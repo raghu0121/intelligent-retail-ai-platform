@@ -221,3 +221,49 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# INTELLIGENT RETAIL AI PLATFORM
+# ==========================================
+
+# Virtual environment
+.venv/
+venv/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local datasets
+data/raw/*
+data/processed/*
+
+# Trained machine learning models
+models/*.pkl
+models/*.joblib
+models/*.onnx
+
+# MLOps and monitoring
+mlruns/
+mlartifacts/
+logs/
+
+# VS Code settings
+.vscode/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Operating system files
+.DS_Store
+Thumbs.db
