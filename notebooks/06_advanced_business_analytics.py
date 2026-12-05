@@ -282,3 +282,41 @@ plt.show()
 print("RFM visualization saved successfully!")
 
 print("\nSTEP 28.5 COMPLETED!")
+
+# ============================================================
+# STEP 28.6: CUSTOMER SEGMENTATION BUSINESS INSIGHTS
+# ============================================================
+
+print("\nSTEP 28.6: CUSTOMER SEGMENTATION BUSINESS INSIGHTS")
+print("=" * 60)
+
+# 1. Calculate customer segment percentages
+
+segment_counts = rfm["Customer_Segment"].value_counts()
+
+segment_percentages = (
+    segment_counts / len(rfm) * 100
+).round(2)
+
+print("\nCUSTOMER SEGMENT PERCENTAGES:")
+print(segment_percentages)
+
+# 2. Create business insights summary
+
+segment_summary = pd.DataFrame({
+    "Customer_Count": segment_counts,
+    "Percentage": segment_percentages
+})
+
+print("\nCUSTOMER SEGMENT SUMMARY:")
+print(segment_summary)
+
+# 3. Save business insights report
+
+segment_summary.to_csv(
+    "reports/customer_segment_insights.csv"
+)
+
+print("\nBusiness insights report saved!")
+
+print("\nSTEP 28.6.1 COMPLETED!")
