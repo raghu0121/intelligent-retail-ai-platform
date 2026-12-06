@@ -877,7 +877,7 @@ risk_report = pd.DataFrame({
         "Product Revenue Risk",
         "Overall Revenue Risk"
     ],
-    "Revenue_Share_Percentage": [
+    "Revenue Share Percentage (N/A for Overall Risk)": [
     top_country_share,
     top_product_share,
     "N/A"
