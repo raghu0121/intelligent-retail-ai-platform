@@ -1,0 +1,30 @@
+Check,Status
+Correct training feature count,PASSED
+Correct validation feature count,PASSED
+Correct training feature order,PASSED
+Correct validation feature order,PASSED
+Correct model feature count,PASSED
+Correct learned feature names,PASSED
+Correct boosting stage count,PASSED
+Correct fitted tree count,PASSED
+Maximum tree depth respected,PASSED
+Correct binary classes,PASSED
+Correct probability dimensions,PASSED
+Finite probabilities,PASSED
+Valid probability range,PASSED
+Probability rows sum to one,PASSED
+Valid binary predictions,PASSED
+Correct feature importance count,PASSED
+Finite feature importance,PASSED
+Nonnegative feature importance,PASSED
+Feature importance normalization,PASSED
+Correct confusion matrix total,PASSED
+Valid validation ROC-AUC,PASSED
+Correct five-model comparison,PASSED
+Correct learning stage count,PASSED
+Correct stage sequence,PASSED
+Finite learning stage metrics,PASSED
+Nonnegative log loss,PASSED
+Final stage ROC-AUC matches,PASSED
+Saved model exists,PASSED
+Reloaded probabilities match,PASSED

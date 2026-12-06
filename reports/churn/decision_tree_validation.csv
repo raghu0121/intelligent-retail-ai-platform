@@ -1,0 +1,29 @@
+Check,Status
+Correct training feature count,PASSED
+Correct validation feature count,PASSED
+Correct training feature order,PASSED
+Correct validation feature order,PASSED
+Correct model feature names,PASSED
+Correct model feature count,PASSED
+Maximum tree depth respected,PASSED
+Minimum leaf size respected,PASSED
+Valid binary classes,PASSED
+Correct probability dimensions,PASSED
+Finite probabilities,PASSED
+Valid probability range,PASSED
+Probability rows sum to one,PASSED
+Valid binary predictions,PASSED
+Correct feature importance count,PASSED
+Finite feature importance,PASSED
+Nonnegative feature importance,PASSED
+Feature importance normalization,PASSED
+Correct confusion matrix total,PASSED
+Valid validation ROC-AUC,PASSED
+Correct four-model comparison,PASSED
+Correct leaf count,PASSED
+Complete training leaf population,PASSED
+Complete validation leaf population,PASSED
+Leaf probabilities match training rates,PASSED
+Human-readable rules generated,PASSED
+Saved model exists,PASSED
+Reloaded probabilities match,PASSED

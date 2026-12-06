@@ -1,0 +1,2 @@
+TreeDepth,TotalNodes,LeafNodes,InternalNodes,RootFeature,RootThreshold,RootGiniImpurity,RootSamples,MinimumLeafSamples,MaximumLeafSamples
+5,55,28,27,MaxPurchaseInterval,16.5,0.4715751742359937,2831,20,347
