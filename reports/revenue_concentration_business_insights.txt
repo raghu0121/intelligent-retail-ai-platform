@@ -1,0 +1,22 @@
+REVENUE CONCENTRATION - BUSINESS INSIGHTS
+=======================================================
+
+1. COUNTRY REVENUE ANALYSIS
+Top country revenue share: 83.90%
+Top 3 countries revenue share: 91.00%
+Top 5 countries revenue share: 94.96%
+Country concentration classification: VERY HIGH
+
+2. PRODUCT REVENUE ANALYSIS
+Top product revenue share: 1.72%
+Top 5 products revenue share: 5.86%
+Top 10 products revenue share: 8.07%
+Product portfolio classification: HIGHLY DIVERSIFIED
+
+3. BUSINESS RECOMMENDATIONS
+- Monitor dependence on major revenue-generating countries.
+- Explore opportunities in underrepresented markets.
+- Maintain a diversified product portfolio.
+- Monitor revenue concentration regularly.
+
+END OF BUSINESS INSIGHTS REPORT
