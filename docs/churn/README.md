@@ -2,9 +2,9 @@
 
 ## Intelligent Retail AI Platform
 
-**Development branch:** `feature/analytics-ml`  
-**Module contributor:** Raghu  
-**Milestone date:** 6 December 2026  
+**Development branch:** `feature/analytics-ml`
+**Module contributor:** Raghu
+**Milestone date:** 6 December 2026
 **Development status:** Initial baseline implementation completed and locally verified.
 
 ---

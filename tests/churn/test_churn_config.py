@@ -94,4 +94,3 @@ def test_expected_training_dates():
     assert windows["prediction_end"] == (
         pd.Timestamp("2010-11-30")
     )
-    
