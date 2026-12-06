@@ -281,3 +281,6 @@ Thumbs.db
 
 # Local IDE workspace files
 *.code-workspace
+/models/churn/*.ubj
+
+/models/churn/lgbmclassifier.txt

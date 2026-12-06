@@ -1,0 +1,82 @@
+|--- MaxPurchaseInterval <= 16.5000
+|   |--- UniqueProducts <= 23.5000
+|   |   |--- TotalQuantity <= 22.5000
+|   |   |   |--- UniqueProducts <= 2.5000
+|   |   |   |   |--- AverageOrderValue <= 35.5500
+|   |   |   |   |   |--- weights: [4.0000, 16.0000] class: 1
+|   |   |   |   |--- AverageOrderValue >  35.5500
+|   |   |   |   |   |--- weights: [0.0000, 20.0000] class: 1
+|   |   |   |--- UniqueProducts >  2.5000
+|   |   |   |   |--- weights: [12.0000, 21.0000] class: 1
+|   |   |--- TotalQuantity >  22.5000
+|   |   |   |--- CustomerTenure <= 112.5000
+|   |   |   |   |--- Monetary <= 300.8000
+|   |   |   |   |   |--- weights: [129.0000, 174.0000] class: 1
+|   |   |   |   |--- Monetary >  300.8000
+|   |   |   |   |   |--- weights: [101.0000, 82.0000] class: 0
+|   |   |   |--- CustomerTenure >  112.5000
+|   |   |   |   |--- TotalQuantity <= 54.5000
+|   |   |   |   |   |--- weights: [35.0000, 29.0000] class: 0
+|   |   |   |   |--- TotalQuantity >  54.5000
+|   |   |   |   |   |--- weights: [103.0000, 203.0000] class: 1
+|   |--- UniqueProducts >  23.5000
+|   |   |--- Monetary <= 642.4750
+|   |   |   |--- AverageBasketSize <= 51.5000
+|   |   |   |   |--- weights: [8.0000, 19.0000] class: 1
+|   |   |   |--- AverageBasketSize >  51.5000
+|   |   |   |   |--- AverageOrderValue <= 515.7700
+|   |   |   |   |   |--- weights: [164.0000, 128.0000] class: 0
+|   |   |   |   |--- AverageOrderValue >  515.7700
+|   |   |   |   |   |--- weights: [17.0000, 30.0000] class: 1
+|   |   |--- Monetary >  642.4750
+|   |   |   |--- Monetary <= 692.1250
+|   |   |   |   |--- weights: [22.0000, 2.0000] class: 0
+|   |   |   |--- Monetary >  692.1250
+|   |   |   |   |--- TotalQuantity <= 507.0000
+|   |   |   |   |   |--- weights: [23.0000, 25.0000] class: 1
+|   |   |   |   |--- TotalQuantity >  507.0000
+|   |   |   |   |   |--- weights: [65.0000, 32.0000] class: 0
+|--- MaxPurchaseInterval >  16.5000
+|   |--- PurchaseIntervalStd <= 2.9142
+|   |   |--- UniqueProducts <= 43.5000
+|   |   |   |--- AverageOrderValue <= 165.6975
+|   |   |   |   |--- CustomerTenure <= 146.0000
+|   |   |   |   |   |--- weights: [25.0000, 18.0000] class: 0
+|   |   |   |   |--- CustomerTenure >  146.0000
+|   |   |   |   |   |--- weights: [13.0000, 26.0000] class: 1
+|   |   |   |--- AverageOrderValue >  165.6975
+|   |   |   |   |--- MaxPurchaseInterval <= 82.5000
+|   |   |   |   |   |--- weights: [140.0000, 53.0000] class: 0
+|   |   |   |   |--- MaxPurchaseInterval >  82.5000
+|   |   |   |   |   |--- weights: [57.0000, 48.0000] class: 0
+|   |   |--- UniqueProducts >  43.5000
+|   |   |   |--- Monetary <= 1276.9750
+|   |   |   |   |--- AveragePurchaseInterval <= 41.5000
+|   |   |   |   |   |--- weights: [23.0000, 12.0000] class: 0
+|   |   |   |   |--- AveragePurchaseInterval >  41.5000
+|   |   |   |   |   |--- weights: [81.0000, 11.0000] class: 0
+|   |   |   |--- Monetary >  1276.9750
+|   |   |   |   |--- OrderValueStd <= 276.5900
+|   |   |   |   |   |--- weights: [9.0000, 11.0000] class: 1
+|   |   |   |   |--- OrderValueStd >  276.5900
+|   |   |   |   |   |--- weights: [21.0000, 8.0000] class: 0
+|   |--- PurchaseIntervalStd >  2.9142
+|   |   |--- AveragePurchaseInterval <= 62.7500
+|   |   |   |--- UniqueProducts <= 59.5000
+|   |   |   |   |--- PurchaseIntervalStd <= 44.0238
+|   |   |   |   |   |--- weights: [283.0000, 52.0000] class: 0
+|   |   |   |   |--- PurchaseIntervalStd >  44.0238
+|   |   |   |   |   |--- weights: [14.0000, 9.0000] class: 0
+|   |   |   |--- UniqueProducts >  59.5000
+|   |   |   |   |--- Recency <= 64.0000
+|   |   |   |   |   |--- weights: [330.0000, 17.0000] class: 0
+|   |   |   |   |--- Recency >  64.0000
+|   |   |   |   |   |--- weights: [24.0000, 6.0000] class: 0
+|   |   |--- AveragePurchaseInterval >  62.7500
+|   |   |   |--- OrderValueStd <= 63.4025
+|   |   |   |   |--- weights: [8.0000, 12.0000] class: 1
+|   |   |   |--- OrderValueStd >  63.4025
+|   |   |   |   |--- CustomerTenure <= 167.5000
+|   |   |   |   |   |--- weights: [30.0000, 5.0000] class: 0
+|   |   |   |   |--- CustomerTenure >  167.5000
+|   |   |   |   |   |--- weights: [12.0000, 9.0000] class: 0
