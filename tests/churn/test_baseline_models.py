@@ -267,4 +267,3 @@ def test_model_persistence(
         model.predict(X),
         reloaded.predict(X)
     )
-    
