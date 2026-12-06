@@ -1,0 +1,31 @@
+Check,Status
+Product: Revenue reconciliation,PASSED
+Product: Quantity reconciliation,PASSED
+Product: Transaction reconciliation,PASSED
+Product: Positive revenue,PASSED
+Country: Revenue reconciliation,PASSED
+Country: Quantity reconciliation,PASSED
+Country: Transaction reconciliation,PASSED
+Country: Positive revenue,PASSED
+Country-product: Revenue reconciliation,PASSED
+Country-product: Quantity reconciliation,PASSED
+Country-product: Transaction reconciliation,PASSED
+Country-product: Positive revenue,PASSED
+Correct product count,PASSED
+Correct country count,PASSED
+Unique stock codes,PASSED
+Unique country categories,PASSED
+Product descriptions available,PASSED
+Product revenue shares sum to 100,PASSED
+Country revenue shares sum to 100,PASSED
+Product revenue ranking correct,PASSED
+Country revenue ranking correct,PASSED
+All products assigned ABC classes,PASSED
+ABC product count reconciliation,PASSED
+ABC revenue reconciliation,PASSED
+ABC revenue shares sum to 100,PASSED
+Valid concentration indices,PASSED
+Unique country-product combinations,PASSED
+Country-product revenue shares sum to 100,PASSED
+Maximum ten top products per country,PASSED
+All countries represented in top products,PASSED

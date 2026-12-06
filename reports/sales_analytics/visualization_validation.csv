@@ -1,0 +1,16 @@
+Figure,Exists,Readable,Width,Height,SizeKiB,Status
+01_daily_revenue.png,True,True,2135,1062,229.46,PASSED
+02_rolling_revenue.png,True,True,2135,1062,210.89,PASSED
+03_weekly_revenue.png,True,True,2135,1062,174.16,PASSED
+04_monthly_revenue.png,True,True,2501,1062,96.98,PASSED
+05_monthly_growth.png,True,True,2501,1062,84.38,PASSED
+06_monthly_seasonality.png,True,True,2142,1061,54.65,PASSED
+07_weekday_sales.png,True,True,2141,1061,57.57,PASSED
+08_top_products_revenue.png,True,True,2311,1422,126.38,PASSED
+09_top_products_quantity.png,True,True,2312,1422,135.31,PASSED
+10_country_revenue.png,True,True,2138,1242,59.04,PASSED
+11_geographical_dependency.png,True,True,1198,1242,67.87,PASSED
+12_abc_classification.png,True,True,2141,1062,43.81,PASSED
+13_product_pareto.png,True,True,2141,1062,112.18,PASSED
+14_revenue_concentration.png,True,True,2141,1062,46.13,PASSED
+15_numerical_distributions.png,True,True,2860,891,76.58,PASSED

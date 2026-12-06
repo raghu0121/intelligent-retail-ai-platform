@@ -1,0 +1,26 @@
+Check,Status
+Daily: Revenue reconciliation,PASSED
+Daily: Quantity reconciliation,PASSED
+Daily: Transaction reconciliation,PASSED
+Daily: Unique periods,PASSED
+Daily: Chronological order,PASSED
+Daily: Nonnegative revenue,PASSED
+Daily: Finite revenue,PASSED
+Weekly: Revenue reconciliation,PASSED
+Weekly: Quantity reconciliation,PASSED
+Weekly: Transaction reconciliation,PASSED
+Weekly: Unique periods,PASSED
+Weekly: Chronological order,PASSED
+Weekly: Nonnegative revenue,PASSED
+Weekly: Finite revenue,PASSED
+Monthly: Revenue reconciliation,PASSED
+Monthly: Quantity reconciliation,PASSED
+Monthly: Transaction reconciliation,PASSED
+Monthly: Unique periods,PASSED
+Monthly: Chronological order,PASSED
+Monthly: Nonnegative revenue,PASSED
+Monthly: Finite revenue,PASSED
+Seven weekday categories,PASSED
+Valid seasonality indices,PASSED
+Final month flagged as partial,PASSED
+Continuous daily calendar,PASSED

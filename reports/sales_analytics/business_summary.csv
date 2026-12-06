@@ -1,0 +1,19 @@
+Metric,Value
+TransactionRecords,1007913
+UniqueInvoices,40077
+UniqueProducts,4917
+UniqueCustomers,5878
+UniqueCountries,43
+TotalQuantitySold,11205148
+TotalRevenue,20476260.448
+AverageOrderValue,510.92298445492423
+AverageTransactionRevenue,20.31550386590906
+MedianTransactionRevenue,10.08
+AverageUnitPrice,4.074251863008017
+MedianUnitPrice,2.1
+IdentifiedTransactions,779425
+UnidentifiedTransactions,228488
+IdentifiedCustomerRevenue,17374804.268
+UnidentifiedCustomerRevenue,3101456.1799999997
+StartDate,2009-12-01 07:45:00
+EndDate,2011-12-09 12:50:00

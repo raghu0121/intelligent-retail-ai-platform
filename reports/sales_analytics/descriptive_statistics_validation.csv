@@ -1,0 +1,16 @@
+Check,Status
+Dataset is not empty,PASSED
+Expected transaction count,PASSED
+Expected dataset columns,PASSED
+Revenue is positive,PASSED
+Quantity is positive,PASSED
+Price is positive,PASSED
+Revenue values are finite,PASSED
+Revenue calculation is correct,PASSED
+Correct order count,PASSED
+Order revenue reconciliation,PASSED
+Order quantity reconciliation,PASSED
+Transaction count reconciliation,PASSED
+Correct numerical feature count,PASSED
+Unique summary metrics,PASSED
+No missing numerical statistics,PASSED
