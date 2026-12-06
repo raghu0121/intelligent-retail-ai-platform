@@ -1,0 +1,21 @@
+Check,Status
+Correct training feature shape,PASSED
+Correct validation feature shape,PASSED
+Finite transformed training values,PASSED
+Finite transformed validation values,PASSED
+Correct coefficient count,PASSED
+Finite model coefficients,PASSED
+Correct transformed feature names,PASSED
+Model converged before iteration limit,PASSED
+DummyClassifier: Probability shape,PASSED
+DummyClassifier: Valid probabilities,PASSED
+DummyClassifier: Probability sums,PASSED
+DummyClassifier: Valid predictions,PASSED
+DummyClassifier: Confusion matrix total,PASSED
+LogisticRegression: Probability shape,PASSED
+LogisticRegression: Valid probabilities,PASSED
+LogisticRegression: Probability sums,PASSED
+LogisticRegression: Valid predictions,PASSED
+LogisticRegression: Confusion matrix total,PASSED
+Four evaluation records available,PASSED
+Evaluation metrics within bounds,PASSED

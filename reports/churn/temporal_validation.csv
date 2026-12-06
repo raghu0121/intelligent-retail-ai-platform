@@ -1,0 +1,65 @@
+Category,Check,Status
+Training,Correct observation window length,PASSED
+Training,Correct prediction window length,PASSED
+Training,Observation ends before prediction transactions,PASSED
+Training,Historical data coverage,PASSED
+Training,Prediction data coverage,PASSED
+Validation,Correct observation window length,PASSED
+Validation,Correct prediction window length,PASSED
+Validation,Observation ends before prediction transactions,PASSED
+Validation,Historical data coverage,PASSED
+Validation,Prediction data coverage,PASSED
+Test,Correct observation window length,PASSED
+Test,Correct prediction window length,PASSED
+Test,Observation ends before prediction transactions,PASSED
+Test,Historical data coverage,PASSED
+Test,Prediction data coverage,PASSED
+Chronology,Training cutoff precedes validation cutoff,PASSED
+Chronology,Validation cutoff precedes test cutoff,PASSED
+Chronology,Training labels available before validation cutoff,PASSED
+Chronology,Validation labels available before test cutoff,PASSED
+Chronology,Training and validation observation windows separated,PASSED
+Chronology,Validation and test observation windows separated,PASSED
+Training,Dataset is not empty,PASSED
+Training,Correct cutoff date,PASSED
+Training,Unique customer snapshots,PASSED
+Training,Correct number of ML features,PASSED
+Training,Correct feature order,PASSED
+Training,No missing feature values,PASSED
+Training,Finite feature values,PASSED
+Training,Customer ID excluded,PASSED
+Training,Cutoff date excluded,PASSED
+Training,Churn target excluded,PASSED
+Training,Valid binary target,PASSED
+Training,Feature and target row counts match,PASSED
+Training,Feature and target indices aligned,PASSED
+Validation,Dataset is not empty,PASSED
+Validation,Correct cutoff date,PASSED
+Validation,Unique customer snapshots,PASSED
+Validation,Correct number of ML features,PASSED
+Validation,Correct feature order,PASSED
+Validation,No missing feature values,PASSED
+Validation,Finite feature values,PASSED
+Validation,Customer ID excluded,PASSED
+Validation,Cutoff date excluded,PASSED
+Validation,Churn target excluded,PASSED
+Validation,Valid binary target,PASSED
+Validation,Feature and target row counts match,PASSED
+Validation,Feature and target indices aligned,PASSED
+Training,Historical data is not empty,PASSED
+Training,Future transactions removed,PASSED
+Training,Observation transactions precede cutoff,PASSED
+Training,Features unchanged after removing future data,PASSED
+Training,Customer population unchanged,PASSED
+Validation,Historical data is not empty,PASSED
+Validation,Future transactions removed,PASSED
+Validation,Observation transactions precede cutoff,PASSED
+Validation,Features unchanged after removing future data,PASSED
+Validation,Customer population unchanged,PASSED
+Training,Prediction transactions begin at cutoff or later,PASSED
+Training,Prediction transactions within horizon,PASSED
+Training,All churn labels independently verified,PASSED
+Validation,Prediction transactions begin at cutoff or later,PASSED
+Validation,Prediction transactions within horizon,PASSED
+Validation,All churn labels independently verified,PASSED
+Customer overlap,No identical snapshots across datasets,PASSED
