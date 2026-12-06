@@ -1,0 +1,3 @@
+Model,Filename,SizeKiB,ScikitLearnVersion,JoblibVersion,Threshold,Verification
+DummyClassifier,dummyclassifier.joblib,0.6689453125,1.9.1,1.6.0,0.5,PASSED
+LogisticRegression,logisticregression.joblib,2.3154296875,1.9.1,1.6.0,0.5,PASSED

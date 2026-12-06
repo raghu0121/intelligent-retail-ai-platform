@@ -1,0 +1,4 @@
+Dataset,observation_start,observation_end,prediction_start,prediction_end,ObservationDays,PredictionDays
+Training,2010-03-05,2010-09-01,2010-09-01,2010-11-30,180,90
+Validation,2010-09-02,2011-03-01,2011-03-01,2011-05-30,180,90
+Test,2011-03-05,2011-09-01,2011-09-01,2011-11-30,180,90

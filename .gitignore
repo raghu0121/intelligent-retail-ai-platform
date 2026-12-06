@@ -267,3 +267,17 @@ logs/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# ============================================================
+# Customer Churn Intelligence - Generated Artifacts
+# ============================================================
+
+# Serialized machine learning models
+/models/churn/*.joblib
+
+# Generated automated testing reports
+/reports/churn/test_coverage/
+/reports/churn/pytest_results.xml
+
+# Local IDE workspace files
+*.code-workspace
