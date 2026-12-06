@@ -1,0 +1,11 @@
+Dimension,Metric,Value
+Product,Top1RevenueSharePct,1.6566806271168208
+Product,Top5RevenueSharePct,6.924920317364385
+Product,Top10RevenueSharePct,10.292503386309729
+Product,Top20RevenueSharePct,13.85163417511146
+Product,HHI,21.359266266363846
+Country,Top1RevenueSharePct,85.02624862197688
+Country,Top5RevenueSharePct,94.73642595659955
+Country,Top10RevenueSharePct,97.36753162830252
+Country,Top20RevenueSharePct,99.32847235290254
+Country,HHI,7256.364940589124
