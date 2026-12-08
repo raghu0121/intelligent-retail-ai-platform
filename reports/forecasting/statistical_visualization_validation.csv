@@ -1,0 +1,8 @@
+Figure,Width,Height,Status
+statistical_mae_comparison.png,2856,1420,PASSED
+statistical_rmse_comparison.png,2856,1420,PASSED
+statistical_wape_comparison.png,2856,1420,PASSED
+statistical_mase_comparison.png,2856,1420,PASSED
+statistical_biaspct_comparison.png,2856,1419,PASSED
+statistical_baseline_improvement.png,2859,1419,PASSED
+statistical_alpha_sensitivity.png,2501,1066,PASSED

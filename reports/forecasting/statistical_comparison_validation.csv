@@ -1,0 +1,52 @@
+Check,Status
+Total evaluation results,PASSED
+Total validation configurations,PASSED
+Baseline results preserved,PASSED
+Statistical results complete,PASSED
+Only train and validation partitions,PASSED
+Validation ranking contains validation only,PASSED
+Unique evaluation configurations,PASSED
+Unique validation configurations,PASSED
+Two overall leaders,PASSED
+Eleven frequency-family leaders,PASSED
+Six Croston-SBA pairs,PASSED
+SBA correction verified on real predictions,PASSED
+Positive observation counts,PASSED
+Positive product counts,PASSED
+Finite MAE,PASSED
+Finite RMSE,PASSED
+Nonnegative MAE,PASSED
+Nonnegative RMSE,PASSED
+RMSE at least MAE,PASSED
+Nonnegative actual demand,PASSED
+Nonnegative predicted demand,PASSED
+MASE coverage within bounds,PASSED
+Zero demand percentage within bounds,PASSED
+Daily: configuration count,PASSED
+Daily: same observation counts,PASSED
+Daily: same product counts,PASSED
+Daily: same actual demand totals,PASSED
+Daily: same zero-demand percentage,PASSED
+Daily: same MASE coverage,PASSED
+Daily: consecutive ranks,PASSED
+Daily: MAE ranking correct,PASSED
+Daily: one naive benchmark,PASSED
+Daily: naive improvement zero,PASSED
+Daily: SES candidates complete,PASSED
+Daily: Croston candidates complete,PASSED
+Daily: SBA candidates complete,PASSED
+Daily: correct leading MAE,PASSED
+Weekly: configuration count,PASSED
+Weekly: same observation counts,PASSED
+Weekly: same product counts,PASSED
+Weekly: same actual demand totals,PASSED
+Weekly: same zero-demand percentage,PASSED
+Weekly: same MASE coverage,PASSED
+Weekly: consecutive ranks,PASSED
+Weekly: MAE ranking correct,PASSED
+Weekly: one naive benchmark,PASSED
+Weekly: naive improvement zero,PASSED
+Weekly: SES candidates complete,PASSED
+Weekly: Croston candidates complete,PASSED
+Weekly: SBA candidates complete,PASSED
+Weekly: correct leading MAE,PASSED
