@@ -1,0 +1,10 @@
+Figure,Width,Height,Status
+mae_comparison.png,2496,891,PASSED
+rmse_comparison.png,2496,891,PASSED
+wape_comparison.png,2496,891,PASSED
+mase_comparison.png,2496,891,PASSED
+forecast_bias_comparison.png,2496,890,PASSED
+naive_improvement.png,2496,890,PASSED
+daily_actual_vs_forecast.png,2500,880,PASSED
+weekly_actual_vs_forecast.png,2500,880,PASSED
+product_level_comparison.png,2675,890,PASSED
