@@ -1,0 +1,73 @@
+Check,Status
+Expected 18 evaluation results,PASSED
+Expected nine validation results,PASSED
+All baseline configurations present,PASSED
+Only train and validation evaluated,PASSED
+Unique model evaluation keys,PASSED
+Core metrics finite,PASSED
+MAE nonnegative,PASSED
+RMSE nonnegative,PASSED
+WAPE nonnegative,PASSED
+RMSE greater than or equal to MAE,PASSED
+MASE coverage within valid range,PASSED
+Two primary baseline leaders,PASSED
+Naive improvement equals zero,PASSED
+Unique product evaluation keys,PASSED
+Product comparison counts reconcile,PASSED
+Nine product comparison summaries,PASSED
+Unique period evaluation keys,PASSED
+Nine aggregate evaluation results,PASSED
+Period demand nonnegative,PASSED
+Period predictions nonnegative,PASSED
+D Train: identical observation counts,PASSED
+D Train: identical product counts,PASSED
+D Train: identical actual quantities,PASSED
+D Train: identical MASE coverage,PASSED
+D Validation: identical observation counts,PASSED
+D Validation: identical product counts,PASSED
+D Validation: identical actual quantities,PASSED
+D Validation: identical MASE coverage,PASSED
+W-MON Train: identical observation counts,PASSED
+W-MON Train: identical product counts,PASSED
+W-MON Train: identical actual quantities,PASSED
+W-MON Train: identical MASE coverage,PASSED
+W-MON Validation: identical observation counts,PASSED
+W-MON Validation: identical product counts,PASSED
+W-MON Validation: identical actual quantities,PASSED
+W-MON Validation: identical MASE coverage,PASSED
+D MovingAverage_28: product observations reconcile,PASSED
+D MovingAverage_28: product MAE reconciles,PASSED
+D MovingAverage_28: actual period quantity reconciles,PASSED
+D MovingAverage_28: predicted period quantity reconciles,PASSED
+D MovingAverage_14: product observations reconcile,PASSED
+D MovingAverage_14: product MAE reconciles,PASSED
+D MovingAverage_14: actual period quantity reconciles,PASSED
+D MovingAverage_14: predicted period quantity reconciles,PASSED
+D MovingAverage_7: product observations reconcile,PASSED
+D MovingAverage_7: product MAE reconciles,PASSED
+D MovingAverage_7: actual period quantity reconciles,PASSED
+D MovingAverage_7: predicted period quantity reconciles,PASSED
+D SeasonalNaive: product observations reconcile,PASSED
+D SeasonalNaive: product MAE reconciles,PASSED
+D SeasonalNaive: actual period quantity reconciles,PASSED
+D SeasonalNaive: predicted period quantity reconciles,PASSED
+D Naive: product observations reconcile,PASSED
+D Naive: product MAE reconciles,PASSED
+D Naive: actual period quantity reconciles,PASSED
+D Naive: predicted period quantity reconciles,PASSED
+W-MON MovingAverage_8: product observations reconcile,PASSED
+W-MON MovingAverage_8: product MAE reconciles,PASSED
+W-MON MovingAverage_8: actual period quantity reconciles,PASSED
+W-MON MovingAverage_8: predicted period quantity reconciles,PASSED
+W-MON MovingAverage_13: product observations reconcile,PASSED
+W-MON MovingAverage_13: product MAE reconciles,PASSED
+W-MON MovingAverage_13: actual period quantity reconciles,PASSED
+W-MON MovingAverage_13: predicted period quantity reconciles,PASSED
+W-MON MovingAverage_4: product observations reconcile,PASSED
+W-MON MovingAverage_4: product MAE reconciles,PASSED
+W-MON MovingAverage_4: actual period quantity reconciles,PASSED
+W-MON MovingAverage_4: predicted period quantity reconciles,PASSED
+W-MON Naive: product observations reconcile,PASSED
+W-MON Naive: product MAE reconciles,PASSED
+W-MON Naive: actual period quantity reconciles,PASSED
+W-MON Naive: predicted period quantity reconciles,PASSED
