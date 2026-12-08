@@ -1,0 +1,9 @@
+Figure,Width,Height,Status
+all_models_mae.png,2856,1258,PASSED
+all_models_rmse.png,2858,1258,PASSED
+all_models_wape.png,2856,1258,PASSED
+all_models_mase.png,2854,1258,PASSED
+all_models_bias.png,2856,1258,PASSED
+all_models_naive_improvement.png,2856,1258,PASSED
+forecast_family_comparison.png,2856,1258,PASSED
+forecast_generalization_gap.png,2501,1066,PASSED
