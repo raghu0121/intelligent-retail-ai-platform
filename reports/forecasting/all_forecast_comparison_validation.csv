@@ -1,0 +1,51 @@
+Check,Status
+Expected evaluation records,PASSED
+Expected validation configurations,PASSED
+Ten forecasting families,PASSED
+Three forecasting sources,PASSED
+Only training and validation,PASSED
+No duplicate evaluation records,PASSED
+No missing model identities,PASSED
+Finite MAE and RMSE,PASSED
+Nonnegative MAE and RMSE,PASSED
+RMSE not smaller than MAE,PASSED
+Positive observation counts,PASSED
+Positive product counts,PASSED
+Nonnegative demand quantities,PASSED
+Valid zero-demand percentages,PASSED
+Valid MASE coverage,PASSED
+Two overall leaders,PASSED
+Nineteen family leaders,PASSED
+Six source leaders,PASSED
+Complete generalization gap report,PASSED
+Leaders ranked first,PASSED
+Finite validation metrics,PASSED
+Correct bias arithmetic,PASSED
+Daily: configuration count,PASSED
+Daily: unique models,PASSED
+Daily: equal validation observations,PASSED
+Daily: equal validation products,PASSED
+Daily: equal actual quantity,PASSED
+Daily: equal zero-demand rate,PASSED
+Daily: equal MASE coverage,PASSED
+Daily: correct ranking sequence,PASSED
+Daily: ascending MAE,PASSED
+Daily: one naive reference,PASSED
+Daily: naive improvement zero,PASSED
+Daily: correct selected leader,PASSED
+Daily: correct WAPE arithmetic,PASSED
+Daily: correct bias percentage,PASSED
+Weekly: configuration count,PASSED
+Weekly: unique models,PASSED
+Weekly: equal validation observations,PASSED
+Weekly: equal validation products,PASSED
+Weekly: equal actual quantity,PASSED
+Weekly: equal zero-demand rate,PASSED
+Weekly: equal MASE coverage,PASSED
+Weekly: correct ranking sequence,PASSED
+Weekly: ascending MAE,PASSED
+Weekly: one naive reference,PASSED
+Weekly: naive improvement zero,PASSED
+Weekly: correct selected leader,PASSED
+Weekly: correct WAPE arithmetic,PASSED
+Weekly: correct bias percentage,PASSED
