@@ -284,3 +284,4 @@ Thumbs.db
 /models/churn/*.ubj
 
 /models/churn/lgbmclassifier.txt
+/models/forecasting/

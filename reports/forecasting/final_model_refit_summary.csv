@@ -1,0 +1,3 @@
+Frequency,Model,ModelFamily,TrainingRows,ValidationRows,RefitRows,Products,StartDate,EndDate,TrainingSeconds,ArtifactPath,ArtifactSizeMiB,ArtifactSHA256,SelectionManifestSHA256,Status
+D,XGB_Medium,XGBoost,1638158,436464,2074622,3897,2009-12-30,2011-07-31,37.94255269999849,models/forecasting/daily_model.joblib,0.2113189697265625,20fd65d9ca1a79cb3b6dcc45a64d591bc1c5f3a79a73a31dde9c34260c6b6e7e,f73bf98412a8573cef41a3d080ddd020ea6531aeb0791ee3ea3986dfbbbb6801,PASSED
+W-MON,SES_0.30,SES,186237,57152,243389,3572,2010-03-08,2011-07-25,0.7436487000013585,models/forecasting/weekly_model.joblib,0.08691215515136719,e1cb89defd46bf35a2f3837676bf11e86cec289af9dc39654303d3b1d5a30514,f73bf98412a8573cef41a3d080ddd020ea6531aeb0791ee3ea3986dfbbbb6801,PASSED

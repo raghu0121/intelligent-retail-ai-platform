@@ -1,0 +1,76 @@
+Frequency,Model,Check,Status
+D,XGB_Medium,Correct prediction count,PASSED
+D,XGB_Medium,Unique forecast keys,PASSED
+D,XGB_Medium,Product order preserved,PASSED
+D,XGB_Medium,Forecast dates preserved,PASSED
+D,XGB_Medium,Correct model,PASSED
+D,XGB_Medium,Correct frequency,PASSED
+D,XGB_Medium,Finite point forecasts,PASSED
+D,XGB_Medium,Nonnegative point forecasts,PASSED
+D,XGB_Medium,Actual demand excluded from input,PASSED
+D,XGB_Medium,Actual demand excluded from output,PASSED
+D,XGB_Medium,All reference predictions matched,PASSED
+D,XGB_Medium,Original test predictions reproduced,PASSED
+D,XGB_Medium,Repeated inference deterministic,PASSED
+D,XGB_Medium,80 percent interval nested in 90,PASSED
+D,XGB_Medium,90 percent interval nested in 95,PASSED
+D,XGB_Medium,Saved model artifact unchanged,PASSED
+D,XGB_Medium,80: finite bounds,PASSED
+D,XGB_Medium,80: nonnegative lower bound,PASSED
+D,XGB_Medium,80: point inside interval,PASSED
+D,XGB_Medium,80: lower bound correct,PASSED
+D,XGB_Medium,80: upper bound correct,PASSED
+D,XGB_Medium,90: finite bounds,PASSED
+D,XGB_Medium,90: nonnegative lower bound,PASSED
+D,XGB_Medium,90: point inside interval,PASSED
+D,XGB_Medium,90: lower bound correct,PASSED
+D,XGB_Medium,90: upper bound correct,PASSED
+D,XGB_Medium,95: finite bounds,PASSED
+D,XGB_Medium,95: nonnegative lower bound,PASSED
+D,XGB_Medium,95: point inside interval,PASSED
+D,XGB_Medium,95: lower bound correct,PASSED
+D,XGB_Medium,95: upper bound correct,PASSED
+D,XGB_Medium,Empty request rejected,PASSED
+D,XGB_Medium,Unknown product rejected,PASSED
+D,XGB_Medium,Incorrect horizon rejected,PASSED
+D,XGB_Medium,Duplicate product rejected,PASSED
+D,XGB_Medium,Missing required column rejected,PASSED
+D,XGB_Medium,Missing input value rejected,PASSED
+D,XGB_Medium,Nonfinite feature rejected,PASSED
+W-MON,SES_0.30,Correct prediction count,PASSED
+W-MON,SES_0.30,Unique forecast keys,PASSED
+W-MON,SES_0.30,Product order preserved,PASSED
+W-MON,SES_0.30,Forecast dates preserved,PASSED
+W-MON,SES_0.30,Correct model,PASSED
+W-MON,SES_0.30,Correct frequency,PASSED
+W-MON,SES_0.30,Finite point forecasts,PASSED
+W-MON,SES_0.30,Nonnegative point forecasts,PASSED
+W-MON,SES_0.30,Actual demand excluded from input,PASSED
+W-MON,SES_0.30,Actual demand excluded from output,PASSED
+W-MON,SES_0.30,All reference predictions matched,PASSED
+W-MON,SES_0.30,Original test predictions reproduced,PASSED
+W-MON,SES_0.30,Repeated inference deterministic,PASSED
+W-MON,SES_0.30,80 percent interval nested in 90,PASSED
+W-MON,SES_0.30,90 percent interval nested in 95,PASSED
+W-MON,SES_0.30,Saved model artifact unchanged,PASSED
+W-MON,SES_0.30,80: finite bounds,PASSED
+W-MON,SES_0.30,80: nonnegative lower bound,PASSED
+W-MON,SES_0.30,80: point inside interval,PASSED
+W-MON,SES_0.30,80: lower bound correct,PASSED
+W-MON,SES_0.30,80: upper bound correct,PASSED
+W-MON,SES_0.30,90: finite bounds,PASSED
+W-MON,SES_0.30,90: nonnegative lower bound,PASSED
+W-MON,SES_0.30,90: point inside interval,PASSED
+W-MON,SES_0.30,90: lower bound correct,PASSED
+W-MON,SES_0.30,90: upper bound correct,PASSED
+W-MON,SES_0.30,95: finite bounds,PASSED
+W-MON,SES_0.30,95: nonnegative lower bound,PASSED
+W-MON,SES_0.30,95: point inside interval,PASSED
+W-MON,SES_0.30,95: lower bound correct,PASSED
+W-MON,SES_0.30,95: upper bound correct,PASSED
+W-MON,SES_0.30,Empty request rejected,PASSED
+W-MON,SES_0.30,Unknown product rejected,PASSED
+W-MON,SES_0.30,Incorrect horizon rejected,PASSED
+W-MON,SES_0.30,Duplicate product rejected,PASSED
+W-MON,SES_0.30,Missing required column rejected,PASSED
+W-MON,SES_0.30,Missing input value rejected,PASSED

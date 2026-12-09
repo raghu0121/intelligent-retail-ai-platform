@@ -1,0 +1,3 @@
+Frequency,Model,ProductsForecasted,ForecastStart,ForecastEnd,InferenceSeconds,PredictionsPerSecond,ForecastHorizonPeriods,Status
+D,XGB_Medium,3897,2011-08-01,2011-08-01,0.03325569999287836,117182.9190434883,1,PASSED
+W-MON,SES_0.30,3572,2011-08-01,2011-08-01,0.048315400003048126,73930.87917671487,1,PASSED

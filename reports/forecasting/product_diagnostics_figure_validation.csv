@@ -1,0 +1,11 @@
+Figure,Width,Height,SizeKiB,Status
+daily_product_error_priority.png,1959,1420,71.2138671875,PASSED
+daily_product_benchmark_comparison.png,1600,880,35.8671875,PASSED
+daily_product_bias_categories.png,1769,1060,49.8857421875,PASSED
+daily_product_error_concentration.png,1600,880,78.53515625,PASSED
+daily_product_sparsity_vs_error.png,1780,1060,236.404296875,PASSED
+weekly_product_error_priority.png,1959,1420,71.8193359375,PASSED
+weekly_product_benchmark_comparison.png,1600,880,40.275390625,PASSED
+weekly_product_bias_categories.png,1769,1060,51.060546875,PASSED
+weekly_product_error_concentration.png,1600,880,78.5048828125,PASSED
+weekly_product_sparsity_vs_error.png,1780,1060,132.32421875,PASSED

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "frequency": "D",
+      "model": "XGB_Medium",
+      "family": "XGBoost",
+      "known_products": 3897,
+      "required_columns": [
+        "StockCode",
+        "DemandDate",
+        "Lag_1",
+        "Lag_2",
+        "Lag_7",
+        "Lag_14",
+        "Lag_28",
+        "RollingMean_7",
+        "RollingStd_7",
+        "RollingMin_7",
+        "RollingMax_7",
+        "NonzeroRate_7",
+        "RollingMean_14",
+        "RollingStd_14",
+        "RollingMin_14",
+        "RollingMax_14",
+        "NonzeroRate_14",
+        "RollingMean_28",
+        "RollingStd_28",
+        "RollingMin_28",
+        "RollingMax_28",
+        "NonzeroRate_28",
+        "Month",
+        "Quarter",
+        "WeekOfYear",
+        "MonthSin",
+        "MonthCos",
+        "CalendarPosition",
+        "HistoryPeriods",
+        "HistoricalMeanDemand",
+        "HistoricalNonzeroRate"
+      ],
+      "coverage_levels": [
+        80,
+        90,
+        95
+      ],
+      "forecast_horizon_periods": 1,
+      "model_sha256": "20fd65d9ca1a79cb3b6dcc45a64d591bc1c5f3a79a73a31dde9c34260c6b6e7e",
+      "state_policy": "frozen_snapshot",
+      "strict_conformal_guarantee": false
+    },
+    {
+      "frequency": "W-MON",
+      "model": "SES_0.30",
+      "family": "SES",
+      "known_products": 3572,
+      "required_columns": [
+        "StockCode",
+        "WeekStart"
+      ],
+      "coverage_levels": [
+        80,
+        90,
+        95
+      ],
+      "forecast_horizon_periods": 1,
+      "model_sha256": "e1cb89defd46bf35a2f3837676bf11e86cec289af9dc39654303d3b1d5a30514",
+      "state_policy": "frozen_snapshot",
+      "strict_conformal_guarantee": false
+    }
+  ],
+  "selection_manifest_sha256": "f73bf98412a8573cef41a3d080ddd020ea6531aeb0791ee3ea3986dfbbbb6801",
+  "interval_parameters_sha256": "275884ec2442b48f1304222bb88d79b64a88deece4693a0226e97086e63447c9"
+}

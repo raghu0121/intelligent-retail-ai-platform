@@ -1,0 +1,35 @@
+Check,Status
+59 validation candidates,PASSED
+Validation-only selection,PASSED
+Two selected models,PASSED
+One model per frequency,PASSED
+Correct frequencies,PASSED
+Selection status locked,PASSED
+Primary metric MAE,PASSED
+Nonnegative winner gaps,PASSED
+Finite selected MAE,PASSED
+Finite selected RMSE,PASSED
+Manifest status locked,PASSED
+Manifest has two configurations,PASSED
+Manifest uses validation,PASSED
+No test access during selection,PASSED
+Ranking fingerprint verified,PASSED
+Correct selection rule,PASSED
+Correct refit policy,PASSED
+Correct test boundary,PASSED
+D: candidate count,PASSED
+D: minimum MAE,PASSED
+D: correct tie-breaking,PASSED
+D: existing leader agreement,PASSED
+D: leader MAE agreement,PASSED
+D: manifest model agreement,PASSED
+D: configuration resolved,PASSED
+D: validation cohort agreement,PASSED
+W-MON: candidate count,PASSED
+W-MON: minimum MAE,PASSED
+W-MON: correct tie-breaking,PASSED
+W-MON: existing leader agreement,PASSED
+W-MON: leader MAE agreement,PASSED
+W-MON: manifest model agreement,PASSED
+W-MON: configuration resolved,PASSED
+W-MON: validation cohort agreement,PASSED

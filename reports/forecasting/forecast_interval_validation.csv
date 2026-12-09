@@ -1,0 +1,75 @@
+Frequency,Check,Status
+D,Three coverage levels,PASSED
+D,Three calibration quantiles,PASSED
+D,Calibration precedes test,PASSED
+D,Reserved test boundary respected,PASSED
+D,Unique product-period records,PASSED
+D,Finite actual demand,PASSED
+D,Finite point forecasts,PASSED
+D,Nonnegative point forecasts,PASSED
+D,Nonnegative calibration quantiles,PASSED
+D,Monotonic calibration quantiles,PASSED
+D,Coverage within valid range,PASSED
+D,Coverage components reconcile,PASSED
+D,Nonnegative interval scores,PASSED
+D,Evaluation observation counts correct,PASSED
+D,80 percent interval nested in 90,PASSED
+D,90 percent interval nested in 95,PASSED
+D,Coverage increases with interval level,PASSED
+D,Width increases with interval level,PASSED
+D,80: finite bounds,PASSED
+D,80: nonnegative lower bounds,PASSED
+D,80: point forecast inside bounds,PASSED
+D,80: correct coverage flags,PASSED
+D,80: coverage reconciled,PASSED
+D,80: interval width reconciled,PASSED
+D,90: finite bounds,PASSED
+D,90: nonnegative lower bounds,PASSED
+D,90: point forecast inside bounds,PASSED
+D,90: correct coverage flags,PASSED
+D,90: coverage reconciled,PASSED
+D,90: interval width reconciled,PASSED
+D,95: finite bounds,PASSED
+D,95: nonnegative lower bounds,PASSED
+D,95: point forecast inside bounds,PASSED
+D,95: correct coverage flags,PASSED
+D,95: coverage reconciled,PASSED
+D,95: interval width reconciled,PASSED
+D,Interval persistence round-trip,PASSED
+W-MON,Three coverage levels,PASSED
+W-MON,Three calibration quantiles,PASSED
+W-MON,Calibration precedes test,PASSED
+W-MON,Reserved test boundary respected,PASSED
+W-MON,Unique product-period records,PASSED
+W-MON,Finite actual demand,PASSED
+W-MON,Finite point forecasts,PASSED
+W-MON,Nonnegative point forecasts,PASSED
+W-MON,Nonnegative calibration quantiles,PASSED
+W-MON,Monotonic calibration quantiles,PASSED
+W-MON,Coverage within valid range,PASSED
+W-MON,Coverage components reconcile,PASSED
+W-MON,Nonnegative interval scores,PASSED
+W-MON,Evaluation observation counts correct,PASSED
+W-MON,80 percent interval nested in 90,PASSED
+W-MON,90 percent interval nested in 95,PASSED
+W-MON,Coverage increases with interval level,PASSED
+W-MON,Width increases with interval level,PASSED
+W-MON,80: finite bounds,PASSED
+W-MON,80: nonnegative lower bounds,PASSED
+W-MON,80: point forecast inside bounds,PASSED
+W-MON,80: correct coverage flags,PASSED
+W-MON,80: coverage reconciled,PASSED
+W-MON,80: interval width reconciled,PASSED
+W-MON,90: finite bounds,PASSED
+W-MON,90: nonnegative lower bounds,PASSED
+W-MON,90: point forecast inside bounds,PASSED
+W-MON,90: correct coverage flags,PASSED
+W-MON,90: coverage reconciled,PASSED
+W-MON,90: interval width reconciled,PASSED
+W-MON,95: finite bounds,PASSED
+W-MON,95: nonnegative lower bounds,PASSED
+W-MON,95: point forecast inside bounds,PASSED
+W-MON,95: correct coverage flags,PASSED
+W-MON,95: coverage reconciled,PASSED
+W-MON,95: interval width reconciled,PASSED
+W-MON,Interval persistence round-trip,PASSED
