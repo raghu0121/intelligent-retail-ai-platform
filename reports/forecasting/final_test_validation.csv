@@ -1,0 +1,57 @@
+Frequency,Model,Check,Status
+D,XGB_Medium,Test observations available,PASSED
+D,XGB_Medium,Correct prediction count,PASSED
+D,XGB_Medium,Unique product-period keys,PASSED
+D,XGB_Medium,Product keys preserved,PASSED
+D,XGB_Medium,Period keys preserved,PASSED
+D,XGB_Medium,Actual demand preserved,PASSED
+D,XGB_Medium,Test start respected,PASSED
+D,XGB_Medium,Test end respected,PASSED
+D,XGB_Medium,Finite actual quantities,PASSED
+D,XGB_Medium,Nonnegative actual quantities,PASSED
+D,XGB_Medium,Finite selected predictions,PASSED
+D,XGB_Medium,Nonnegative selected predictions,PASSED
+D,XGB_Medium,Finite naive predictions,PASSED
+D,XGB_Medium,Nonnegative naive predictions,PASSED
+D,XGB_Medium,Naive lag correctly preserved,PASSED
+D,XGB_Medium,Correct selected model,PASSED
+D,XGB_Medium,Correct benchmark,PASSED
+D,XGB_Medium,Two evaluation roles,PASSED
+D,XGB_Medium,Test-only evaluation,PASSED
+D,XGB_Medium,Identical evaluation cohorts,PASSED
+D,XGB_Medium,Selected MAE verified,PASSED
+D,XGB_Medium,Selected RMSE verified,PASSED
+D,XGB_Medium,Selected bias verified,PASSED
+D,XGB_Medium,Naive MAE verified,PASSED
+D,XGB_Medium,Valid MASE coverage,PASSED
+D,XGB_Medium,Saved artifact unchanged,PASSED
+D,XGB_Medium,Selection manifest unchanged,PASSED
+D,XGB_Medium,Prediction persistence round-trip,PASSED
+W-MON,SES_0.30,Test observations available,PASSED
+W-MON,SES_0.30,Correct prediction count,PASSED
+W-MON,SES_0.30,Unique product-period keys,PASSED
+W-MON,SES_0.30,Product keys preserved,PASSED
+W-MON,SES_0.30,Period keys preserved,PASSED
+W-MON,SES_0.30,Actual demand preserved,PASSED
+W-MON,SES_0.30,Test start respected,PASSED
+W-MON,SES_0.30,Test end respected,PASSED
+W-MON,SES_0.30,Finite actual quantities,PASSED
+W-MON,SES_0.30,Nonnegative actual quantities,PASSED
+W-MON,SES_0.30,Finite selected predictions,PASSED
+W-MON,SES_0.30,Nonnegative selected predictions,PASSED
+W-MON,SES_0.30,Finite naive predictions,PASSED
+W-MON,SES_0.30,Nonnegative naive predictions,PASSED
+W-MON,SES_0.30,Naive lag correctly preserved,PASSED
+W-MON,SES_0.30,Correct selected model,PASSED
+W-MON,SES_0.30,Correct benchmark,PASSED
+W-MON,SES_0.30,Two evaluation roles,PASSED
+W-MON,SES_0.30,Test-only evaluation,PASSED
+W-MON,SES_0.30,Identical evaluation cohorts,PASSED
+W-MON,SES_0.30,Selected MAE verified,PASSED
+W-MON,SES_0.30,Selected RMSE verified,PASSED
+W-MON,SES_0.30,Selected bias verified,PASSED
+W-MON,SES_0.30,Naive MAE verified,PASSED
+W-MON,SES_0.30,Valid MASE coverage,PASSED
+W-MON,SES_0.30,Saved artifact unchanged,PASSED
+W-MON,SES_0.30,Selection manifest unchanged,PASSED
+W-MON,SES_0.30,Prediction persistence round-trip,PASSED

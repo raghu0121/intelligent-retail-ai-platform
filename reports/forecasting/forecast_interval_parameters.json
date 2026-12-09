@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "method": "Empirical absolute residual quantiles",
+  "calibration_dataset": "Validation",
+  "coverage_levels": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "forecasting_strategy": "rolling_one_step",
+  "calibration_grouping": "Pooled observations within frequency",
+  "selection_manifest_sha256": "f73bf98412a8573cef41a3d080ddd020ea6531aeb0791ee3ea3986dfbbbb6801",
+  "calibration_report_sha256": "7069d0f5884c32d0f59edded78fd7c76d3eb01f973f80cf41a1c556375426092",
+  "test_used_for_calibration": false,
+  "strict_conformal_guarantee": false,
+  "parameters": [
+    {
+      "frequency": "D",
+      "model": "XGB_Medium",
+      "coverage": 0.8,
+      "quantile": 3.0263302326202393,
+      "calibration_observations": 436464
+    },
+    {
+      "frequency": "D",
+      "model": "XGB_Medium",
+      "coverage": 0.9,
+      "quantile": 6.680067539215088,
+      "calibration_observations": 436464
+    },
+    {
+      "frequency": "D",
+      "model": "XGB_Medium",
+      "coverage": 0.95,
+      "quantile": 12.801215171813965,
+      "calibration_observations": 436464
+    },
+    {
+      "frequency": "W-MON",
+      "model": "SES_0.30",
+      "coverage": 0.8,
+      "quantile": 13.381051917963198,
+      "calibration_observations": 57152
+    },
+    {
+      "frequency": "W-MON",
+      "model": "SES_0.30",
+      "coverage": 0.9,
+      "quantile": 34.3885481959262,
+      "calibration_observations": 57152
+    },
+    {
+      "frequency": "W-MON",
+      "model": "SES_0.30",
+      "coverage": 0.95,
+      "quantile": 69.00984223603697,
+      "calibration_observations": 57152
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Figure,Width,Height,Status
+daily_interval_calibration.png,1420,1060,PASSED
+daily_interval_width.png,1420,880,PASSED
+daily_interval_demand_groups.png,1600,880,PASSED
+weekly_interval_calibration.png,1420,1060,PASSED
+weekly_interval_width.png,1420,880,PASSED
+weekly_interval_demand_groups.png,1600,880,PASSED

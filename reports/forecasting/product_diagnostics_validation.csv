@@ -1,0 +1,69 @@
+Frequency,Check,Status
+D,Correct product count,PASSED
+D,Unique product records,PASSED
+D,All observations preserved,PASSED
+D,Actual quantity preserved,PASSED
+D,Predicted quantity preserved,PASSED
+D,Naive quantity preserved,PASSED
+D,Absolute errors preserved,PASSED
+D,Squared errors preserved,PASSED
+D,Finite product MAE,PASSED
+D,Nonnegative product MAE,PASSED
+D,Finite product RMSE,PASSED
+D,RMSE not below MAE,PASSED
+D,Undefined zero-demand WAPE,PASSED
+D,Undefined zero-demand percentage bias,PASSED
+D,Valid zero-demand percentages,PASSED
+D,Valid underforecast percentages,PASSED
+D,Valid overforecast percentages,PASSED
+D,Directional period counts valid,PASSED
+D,Directional errors reconcile,PASSED
+D,Signed errors reconcile,PASSED
+D,Benchmark categories reconcile,PASSED
+D,Category groups reconcile,PASSED
+D,Correct priority count,PASSED
+D,Priority ranking descending,PASSED
+D,Priority error contribution valid,PASSED
+D,Overall MAE reconciled,PASSED
+D,Overall RMSE reconciled,PASSED
+D,Overall WAPE reconciled,PASSED
+D,Overall bias reconciled,PASSED
+D,Overall MASE reconciled,PASSED
+D,MASE coverage reconciled,PASSED
+D,Naive MAE reconciled,PASSED
+D,Error contribution reconciled,PASSED
+D,Correct frequency,PASSED
+W-MON,Correct product count,PASSED
+W-MON,Unique product records,PASSED
+W-MON,All observations preserved,PASSED
+W-MON,Actual quantity preserved,PASSED
+W-MON,Predicted quantity preserved,PASSED
+W-MON,Naive quantity preserved,PASSED
+W-MON,Absolute errors preserved,PASSED
+W-MON,Squared errors preserved,PASSED
+W-MON,Finite product MAE,PASSED
+W-MON,Nonnegative product MAE,PASSED
+W-MON,Finite product RMSE,PASSED
+W-MON,RMSE not below MAE,PASSED
+W-MON,Undefined zero-demand WAPE,PASSED
+W-MON,Undefined zero-demand percentage bias,PASSED
+W-MON,Valid zero-demand percentages,PASSED
+W-MON,Valid underforecast percentages,PASSED
+W-MON,Valid overforecast percentages,PASSED
+W-MON,Directional period counts valid,PASSED
+W-MON,Directional errors reconcile,PASSED
+W-MON,Signed errors reconcile,PASSED
+W-MON,Benchmark categories reconcile,PASSED
+W-MON,Category groups reconcile,PASSED
+W-MON,Correct priority count,PASSED
+W-MON,Priority ranking descending,PASSED
+W-MON,Priority error contribution valid,PASSED
+W-MON,Overall MAE reconciled,PASSED
+W-MON,Overall RMSE reconciled,PASSED
+W-MON,Overall WAPE reconciled,PASSED
+W-MON,Overall bias reconciled,PASSED
+W-MON,Overall MASE reconciled,PASSED
+W-MON,MASE coverage reconciled,PASSED
+W-MON,Naive MAE reconciled,PASSED
+W-MON,Error contribution reconciled,PASSED
+W-MON,Correct frequency,PASSED

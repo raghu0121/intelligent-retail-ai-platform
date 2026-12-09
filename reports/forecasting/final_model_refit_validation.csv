@@ -1,0 +1,50 @@
+Frequency,Model,Check,Status
+D,XGB_Medium,Correct schema version,PASSED
+D,XGB_Medium,Correct frequency,PASSED
+D,XGB_Medium,Correct selected model,PASSED
+D,XGB_Medium,Correct model family,PASSED
+D,XGB_Medium,Locked configuration preserved,PASSED
+D,XGB_Medium,Selection fingerprint preserved,PASSED
+D,XGB_Medium,Correct feature ordering,PASSED
+D,XGB_Medium,29 forecasting features,PASSED
+D,XGB_Medium,Unique feature names,PASSED
+D,XGB_Medium,Target excluded from predictors,PASSED
+D,XGB_Medium,Product identifier excluded,PASSED
+D,XGB_Medium,Positive refit observations,PASSED
+D,XGB_Medium,Correct combined observation count,PASSED
+D,XGB_Medium,Pretest cutoff respected,PASSED
+D,XGB_Medium,Correct forecasting strategy,PASSED
+D,XGB_Medium,Test dataset not accessed,PASSED
+D,XGB_Medium,Training scales available,PASSED
+D,XGB_Medium,Product cutoff dates available,PASSED
+D,XGB_Medium,All product cutoff dates precede test,PASSED
+D,XGB_Medium,Valid training duration,PASSED
+D,XGB_Medium,Fitted estimator available,PASSED
+D,XGB_Medium,Estimator feature count,PASSED
+D,XGB_Medium,Finite verification predictions,PASSED
+D,XGB_Medium,Nonnegative verification predictions,PASSED
+D,XGB_Medium,Correct scaling policy,PASSED
+D,XGB_Medium,Persistence round-trip,PASSED
+W-MON,SES_0.30,Correct schema version,PASSED
+W-MON,SES_0.30,Correct frequency,PASSED
+W-MON,SES_0.30,Correct selected model,PASSED
+W-MON,SES_0.30,Correct model family,PASSED
+W-MON,SES_0.30,Locked configuration preserved,PASSED
+W-MON,SES_0.30,Selection fingerprint preserved,PASSED
+W-MON,SES_0.30,Correct feature ordering,PASSED
+W-MON,SES_0.30,29 forecasting features,PASSED
+W-MON,SES_0.30,Unique feature names,PASSED
+W-MON,SES_0.30,Target excluded from predictors,PASSED
+W-MON,SES_0.30,Product identifier excluded,PASSED
+W-MON,SES_0.30,Positive refit observations,PASSED
+W-MON,SES_0.30,Correct combined observation count,PASSED
+W-MON,SES_0.30,Pretest cutoff respected,PASSED
+W-MON,SES_0.30,Correct forecasting strategy,PASSED
+W-MON,SES_0.30,Test dataset not accessed,PASSED
+W-MON,SES_0.30,Training scales available,PASSED
+W-MON,SES_0.30,Product cutoff dates available,PASSED
+W-MON,SES_0.30,All product cutoff dates precede test,PASSED
+W-MON,SES_0.30,Valid training duration,PASSED
+W-MON,SES_0.30,Statistical states available,PASSED
+W-MON,SES_0.30,Complete statistical state coverage,PASSED
+W-MON,SES_0.30,Persistence round-trip,PASSED
