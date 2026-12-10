@@ -1,0 +1,8 @@
+Figure,Width,Height,SizeBytes,Status
+churn_threshold_gradientboosting.png,1961,1060,135222,PASSED
+churn_threshold_lightgbm.png,1961,1060,145255,PASSED
+churn_threshold_logisticregression.png,1961,1060,142166,PASSED
+churn_threshold_randomforest.png,1961,1060,141787,PASSED
+churn_threshold_xgboost.png,1961,1060,142683,PASSED
+churn_threshold_f1_comparison.png,1962,1060,141320,PASSED
+churn_threshold_campaign_workload.png,1960,1060,153595,PASSED

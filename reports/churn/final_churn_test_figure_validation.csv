@@ -1,0 +1,10 @@
+Figure,Width,Height,SizeBytes,Status
+final_churn_test_roc.png,1601,1240,105320,PASSED
+final_churn_test_precision_recall.png,1601,1240,113079,PASSED
+final_churn_test_confusion_matrices.png,2678,837,54211,PASSED
+final_churn_test_calibration.png,1601,1240,116371,PASSED
+final_churn_test_classification_metrics.png,2142,1237,60727,PASSED
+final_churn_validation_test_comparison.png,1961,1237,56242,PASSED
+final_churn_test_probability_distribution.png,1781,1240,56337,PASSED
+final_churn_test_risk_segments.png,1781,1240,50735,PASSED
+final_churn_test_risk_population.png,1601,1060,35088,PASSED

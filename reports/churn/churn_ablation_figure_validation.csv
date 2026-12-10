@@ -1,0 +1,7 @@
+Figure,Width,Height,SizeBytes,Status
+churn_ablation_validation_roc_auc.png,2142,1058,71564,PASSED
+churn_ablation_validation_averageprecision.png,2141,1058,75808,PASSED
+churn_ablation_validation_brierscore.png,2141,1058,67650,PASSED
+churn_ablation_optimizedf1.png,2141,1058,71793,PASSED
+churn_ablation_roc_auc_loss.png,2140,1058,75607,PASSED
+churn_ablation_feature_efficiency.png,1961,1060,71464,PASSED

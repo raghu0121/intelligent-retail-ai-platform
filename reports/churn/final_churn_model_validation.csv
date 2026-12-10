@@ -1,0 +1,31 @@
+Check,Status
+Five final candidates,PASSED
+Exactly one selected candidate,PASSED
+Selected candidate ranked first,PASSED
+Selected model has highest candidate ROC-AUC,PASSED
+Valid feature count,PASSED
+Unique selected features,PASSED
+Valid calibration method,PASSED
+Valid threshold,PASSED
+Correct threshold policy,PASSED
+Correct training population,PASSED
+Correct calibration population,PASSED
+Ten reproduction checks,PASSED
+All reproduction checks passed,PASSED
+Artifact exists,PASSED
+Manifest exists,PASSED
+Artifact fingerprint verified,PASSED
+Restored model family matches,PASSED
+Restored feature order matches,PASSED
+Restored threshold matches,PASSED
+100 prediction rows,PASSED
+Raw probabilities reproduced,PASSED
+Calibrated probabilities reproduced,PASSED
+Classification decisions reproduced,PASSED
+Valid probability range,PASSED
+Finite prediction values,PASSED
+Binary classification decisions,PASSED
+Correct threshold application,PASSED
+Prediction index preserved,PASSED
+Selection locked,PASSED
+Test access flag disabled,PASSED

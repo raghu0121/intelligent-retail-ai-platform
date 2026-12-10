@@ -1,0 +1,17 @@
+{
+    "ModelFamily": "RandomForest",
+    "CandidateID": "Candidate_010",
+    "CalibrationMethod": "Sigmoid",
+    "Threshold": 0.34,
+    "TestCutoff": "2011-09-01",
+    "TestCustomers": 2772,
+    "ActualChurners": 1089,
+    "ModelSHA256": "557656df2d519e3fb0ab75ec25c19ef34fa1c67d8a49e9d5e73b937162c10f34",
+    "SelectionManifestSHA256": "04a930812b43ee6dc7cf294420ecbf4429059bc07177dabdc68eeb842d2b4f9b",
+    "TestDatasetSHA256": "189d010f1c6f7b97f0d0f5e159ae90283597c67190109bb0e31f344a8f2a3bde",
+    "PredictionsSHA256": "83a29fea6e1fb3c9016670d4bfee067090b2ca80d113ba627dbbc761e08f34ca",
+    "ModelRetrained": false,
+    "ThresholdChanged": false,
+    "TestDatasetAccessed": true,
+    "EvaluationCompleted": true
+}

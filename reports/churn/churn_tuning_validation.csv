@@ -1,0 +1,56 @@
+Check,Status
+55 candidate configurations,PASSED
+Unique candidate identifiers,PASSED
+Expected model families,PASSED
+Expected family search sizes,PASSED
+Correct training population,PASSED
+Correct validation population,PASSED
+Correct feature count,PASSED
+Fixed evaluation threshold,PASSED
+Positive execution times,PASSED
+Complete ranking,PASSED
+Consecutive primary ranks,PASSED
+ROC-AUC sorted descending,PASSED
+Five family leaders,PASSED
+Unique family leaders,PASSED
+Correct family leader ranks,PASSED
+Five original comparisons,PASSED
+Original metrics available,PASSED
+Correct ROC-AUC differences,PASSED
+Train_ROC_AUC: finite,PASSED
+Train_ROC_AUC: valid range,PASSED
+Train_AveragePrecision: finite,PASSED
+Train_AveragePrecision: valid range,PASSED
+Train_Accuracy: finite,PASSED
+Train_Accuracy: valid range,PASSED
+Train_BalancedAccuracy: finite,PASSED
+Train_BalancedAccuracy: valid range,PASSED
+Train_Precision: finite,PASSED
+Train_Precision: valid range,PASSED
+Train_Recall: finite,PASSED
+Train_Recall: valid range,PASSED
+Train_F1: finite,PASSED
+Train_F1: valid range,PASSED
+Train_BrierScore: finite,PASSED
+Train_BrierScore: valid range,PASSED
+Validation_ROC_AUC: finite,PASSED
+Validation_ROC_AUC: valid range,PASSED
+Validation_AveragePrecision: finite,PASSED
+Validation_AveragePrecision: valid range,PASSED
+Validation_Accuracy: finite,PASSED
+Validation_Accuracy: valid range,PASSED
+Validation_BalancedAccuracy: finite,PASSED
+Validation_BalancedAccuracy: valid range,PASSED
+Validation_Precision: finite,PASSED
+Validation_Precision: valid range,PASSED
+Validation_Recall: finite,PASSED
+Validation_Recall: valid range,PASSED
+Validation_F1: finite,PASSED
+Validation_F1: valid range,PASSED
+Validation_BrierScore: finite,PASSED
+Validation_BrierScore: valid range,PASSED
+LogisticRegression: correct leader,PASSED
+RandomForest: correct leader,PASSED
+GradientBoosting: correct leader,PASSED
+XGBoost: correct leader,PASSED
+LightGBM: correct leader,PASSED

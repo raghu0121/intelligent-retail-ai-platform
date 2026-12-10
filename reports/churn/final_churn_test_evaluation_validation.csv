@@ -1,0 +1,49 @@
+Check,Status
+Three evaluation configurations,PASSED
+Unique configuration names,PASSED
+Correct test population,PASSED
+Unique test customers,PASSED
+Correct actual churn count,PASSED
+Correct actual returning count,PASSED
+Valid raw probabilities,PASSED
+Valid calibrated probabilities,PASSED
+Valid dummy probabilities,PASSED
+Binary predictions,PASSED
+Locked threshold preserved,PASSED
+Correct classification decisions,PASSED
+Correct dummy ROC-AUC,PASSED
+Correct dummy average precision,PASSED
+Valid prediction outcomes,PASSED
+Five validation-test comparisons,PASSED
+Ten dummy comparisons,PASSED
+Four risk segments,PASSED
+Complete risk segment population,PASSED
+Complete risk segment churn count,PASSED
+Nine visualization records,PASSED
+All visualizations verified,PASSED
+Model artifact unchanged,PASSED
+Selection manifest unchanged,PASSED
+Test dataset unchanged,PASSED
+Finite evaluation metrics,PASSED
+TrainingPriorDummy: confusion matrix total,PASSED
+TrainingPriorDummy: actual positive total,PASSED
+TrainingPriorDummy: actual negative total,PASSED
+TrainingPriorDummy: predicted positive total,PASSED
+TrainingPriorDummy: accuracy reproduced,PASSED
+TrainingPriorDummy: complete calibration bins,PASSED
+RawClassifier: confusion matrix total,PASSED
+RawClassifier: actual positive total,PASSED
+RawClassifier: actual negative total,PASSED
+RawClassifier: predicted positive total,PASSED
+RawClassifier: accuracy reproduced,PASSED
+RawClassifier: complete calibration bins,PASSED
+LockedFinalModel: confusion matrix total,PASSED
+LockedFinalModel: actual positive total,PASSED
+LockedFinalModel: actual negative total,PASSED
+LockedFinalModel: predicted positive total,PASSED
+LockedFinalModel: accuracy reproduced,PASSED
+LockedFinalModel: complete calibration bins,PASSED
+Final model: TP reproduced,PASSED
+Final model: TN reproduced,PASSED
+Final model: FP reproduced,PASSED
+Final model: FN reproduced,PASSED

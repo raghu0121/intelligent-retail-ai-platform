@@ -1,0 +1,101 @@
+Check,Status
+15 calibration experiments,PASSED
+Five classifier families,PASSED
+Three calibration methods,PASSED
+Unique experiments,PASSED
+Validation population unchanged,PASSED
+75 fold records,PASSED
+No fold overlap,PASSED
+All fold checks passed,PASSED
+75 operating policies,PASSED
+15 reproduction checks,PASSED
+Original metrics reproduced,PASSED
+Complete ranking,PASSED
+Consecutive ranks,PASSED
+Brier ranking correct,PASSED
+Five family leaders,PASSED
+Unique family leaders,PASSED
+Correct family ranks,PASSED
+Nonnegative log loss,PASSED
+Finite log loss,PASSED
+Valid reliability bin counts,PASSED
+Optimized F1 not below default,PASSED
+ROC_AUC: finite and valid,PASSED
+AveragePrecision: finite and valid,PASSED
+Accuracy: finite and valid,PASSED
+BalancedAccuracy: finite and valid,PASSED
+Precision: finite and valid,PASSED
+Recall: finite and valid,PASSED
+F1: finite and valid,PASSED
+BrierScore: finite and valid,PASSED
+ExpectedCalibrationError: finite and valid,PASSED
+MaximumCalibrationError: finite and valid,PASSED
+MeanPredictedProbability: finite and valid,PASSED
+ObservedChurnRate: finite and valid,PASSED
+GradientBoosting/Isotonic: bin population,PASSED
+GradientBoosting/Isotonic: bin weights,PASSED
+GradientBoosting/Sigmoid: bin population,PASSED
+GradientBoosting/Sigmoid: bin weights,PASSED
+GradientBoosting/Uncalibrated: bin population,PASSED
+GradientBoosting/Uncalibrated: bin weights,PASSED
+LightGBM/Isotonic: bin population,PASSED
+LightGBM/Isotonic: bin weights,PASSED
+LightGBM/Sigmoid: bin population,PASSED
+LightGBM/Sigmoid: bin weights,PASSED
+LightGBM/Uncalibrated: bin population,PASSED
+LightGBM/Uncalibrated: bin weights,PASSED
+LogisticRegression/Isotonic: bin population,PASSED
+LogisticRegression/Isotonic: bin weights,PASSED
+LogisticRegression/Sigmoid: bin population,PASSED
+LogisticRegression/Sigmoid: bin weights,PASSED
+LogisticRegression/Uncalibrated: bin population,PASSED
+LogisticRegression/Uncalibrated: bin weights,PASSED
+RandomForest/Isotonic: bin population,PASSED
+RandomForest/Isotonic: bin weights,PASSED
+RandomForest/Sigmoid: bin population,PASSED
+RandomForest/Sigmoid: bin weights,PASSED
+RandomForest/Uncalibrated: bin population,PASSED
+RandomForest/Uncalibrated: bin weights,PASSED
+XGBoost/Isotonic: bin population,PASSED
+XGBoost/Isotonic: bin weights,PASSED
+XGBoost/Sigmoid: bin population,PASSED
+XGBoost/Sigmoid: bin weights,PASSED
+XGBoost/Uncalibrated: bin population,PASSED
+XGBoost/Uncalibrated: bin weights,PASSED
+GradientBoosting/Isotonic: fold coverage,PASSED
+GradientBoosting/Isotonic: five folds,PASSED
+GradientBoosting/Sigmoid: fold coverage,PASSED
+GradientBoosting/Sigmoid: five folds,PASSED
+GradientBoosting/Uncalibrated: fold coverage,PASSED
+GradientBoosting/Uncalibrated: five folds,PASSED
+LightGBM/Isotonic: fold coverage,PASSED
+LightGBM/Isotonic: five folds,PASSED
+LightGBM/Sigmoid: fold coverage,PASSED
+LightGBM/Sigmoid: five folds,PASSED
+LightGBM/Uncalibrated: fold coverage,PASSED
+LightGBM/Uncalibrated: five folds,PASSED
+LogisticRegression/Isotonic: fold coverage,PASSED
+LogisticRegression/Isotonic: five folds,PASSED
+LogisticRegression/Sigmoid: fold coverage,PASSED
+LogisticRegression/Sigmoid: five folds,PASSED
+LogisticRegression/Uncalibrated: fold coverage,PASSED
+LogisticRegression/Uncalibrated: five folds,PASSED
+RandomForest/Isotonic: fold coverage,PASSED
+RandomForest/Isotonic: five folds,PASSED
+RandomForest/Sigmoid: fold coverage,PASSED
+RandomForest/Sigmoid: five folds,PASSED
+RandomForest/Uncalibrated: fold coverage,PASSED
+RandomForest/Uncalibrated: five folds,PASSED
+XGBoost/Isotonic: fold coverage,PASSED
+XGBoost/Isotonic: five folds,PASSED
+XGBoost/Sigmoid: fold coverage,PASSED
+XGBoost/Sigmoid: five folds,PASSED
+XGBoost/Uncalibrated: fold coverage,PASSED
+XGBoost/Uncalibrated: five folds,PASSED
+GradientBoosting: minimum Brier leader,PASSED
+LightGBM: minimum Brier leader,PASSED
+LogisticRegression: minimum Brier leader,PASSED
+RandomForest: minimum Brier leader,PASSED
+XGBoost: minimum Brier leader,PASSED
+Raw Brier reduction equals zero,PASSED
+Raw ECE reduction equals zero,PASSED

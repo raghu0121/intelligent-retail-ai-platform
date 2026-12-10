@@ -1,0 +1,2 @@
+Dataset,CutoffDate,ObservationDays,PredictionDays,Customers,Features,ChurnedCustomers,ReturningCustomers,ChurnRatePct
+ReservedTest,2011-09-01,180,90,2772,20,1089,1683,39.285714285714285

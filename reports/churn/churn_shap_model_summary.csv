@@ -1,0 +1,6 @@
+ModelFamily,CandidateID,FeatureGroup,CalibrationMethod,ExplainedOutput,Features,BackgroundRows,ExplainedCustomers,TopFeature,TopFeatureMeanAbsoluteSHAP,MeanPredictedProbability,MaximumAdditivityError,ExecutionSeconds
+LogisticRegression,Candidate_001,AllFeatures,Isotonic,UncalibratedProbability,20,50,200,PurchaseIntervalStd,0.01909781409003782,0.5017506255379773,3.972928652729024e-10,18.729295999990427
+RandomForest,Candidate_010,AllFeatures,Sigmoid,UncalibratedProbability,20,50,200,MaxPurchaseInterval,0.030410046921546842,0.39744372107525633,6.661338147750939e-16,227.13942409999436
+XGBoost,Candidate_033,RFMOnly,Isotonic,UncalibratedProbability,7,50,200,Frequency,0.05672407015696165,0.39058205485343933,5.551115123125783e-17,21.106267399998615
+GradientBoosting,Candidate_024,BehavioralOnly,Isotonic,UncalibratedProbability,13,50,200,MaxPurchaseInterval,0.055728938890532265,0.39771512301290307,5.551115123125783e-16,14.85813860000053
+LightGBM,Candidate_044,RFMOnly,Sigmoid,UncalibratedProbability,7,50,200,Frequency,0.056549621327130394,0.5350145329295841,9.992007221626409e-16,22.174652700006845

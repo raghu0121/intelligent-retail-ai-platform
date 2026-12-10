@@ -1,0 +1,60 @@
+Check,Status
+Four class distribution records,PASSED
+Training population preserved,PASSED
+Validation population preserved,PASSED
+Eight class weight records,PASSED
+Positive class weights,PASSED
+20 experiment configurations,PASSED
+Five model families,PASSED
+Four weighting strategies,PASSED
+Unique experiments,PASSED
+Training rows unchanged,PASSED
+Validation rows unchanged,PASSED
+20 features preserved,PASSED
+100 operating policies,PASSED
+15 reproduction checks,PASSED
+Unweighted metrics reproduced,PASSED
+Complete ranking,PASSED
+Consecutive ranks,PASSED
+ROC-AUC ranking correct,PASSED
+Five family leaders,PASSED
+Unique family leaders,PASSED
+Family leader ranks correct,PASSED
+Optimized F1 not below default,PASSED
+Optimized balanced accuracy not below default,PASSED
+Balanced total class weights equal,PASSED
+Unweighted sample weights equal one,PASSED
+Unweighted: weight shares sum to 100,PASSED
+Unweighted: five experiments,PASSED
+Balanced: weight shares sum to 100,PASSED
+Balanced: five experiments,PASSED
+ChurnWeighted_1.5: weight shares sum to 100,PASSED
+ChurnWeighted_1.5: five experiments,PASSED
+ChurnWeighted_2.0: weight shares sum to 100,PASSED
+ChurnWeighted_2.0: five experiments,PASSED
+Train_ROC_AUC: finite and valid,PASSED
+Train_AveragePrecision: finite and valid,PASSED
+Train_Accuracy: finite and valid,PASSED
+Train_BalancedAccuracy: finite and valid,PASSED
+Train_Precision: finite and valid,PASSED
+Train_Recall: finite and valid,PASSED
+Train_F1: finite and valid,PASSED
+Train_BrierScore: finite and valid,PASSED
+Validation_ROC_AUC: finite and valid,PASSED
+Validation_AveragePrecision: finite and valid,PASSED
+Validation_Accuracy: finite and valid,PASSED
+Validation_BalancedAccuracy: finite and valid,PASSED
+Validation_Precision: finite and valid,PASSED
+Validation_Recall: finite and valid,PASSED
+Validation_F1: finite and valid,PASSED
+Validation_BrierScore: finite and valid,PASSED
+GradientBoosting: four strategies,PASSED
+GradientBoosting: correct leader,PASSED
+LightGBM: four strategies,PASSED
+LightGBM: correct leader,PASSED
+LogisticRegression: four strategies,PASSED
+LogisticRegression: correct leader,PASSED
+RandomForest: four strategies,PASSED
+RandomForest: correct leader,PASSED
+XGBoost: four strategies,PASSED
+XGBoost: correct leader,PASSED

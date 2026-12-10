@@ -1,0 +1,62 @@
+Check,Status
+Valid feature group definitions,PASSED
+15 model configurations,PASSED
+Five classifier families,PASSED
+Three feature configurations,PASSED
+Unique experiments,PASSED
+Training population unchanged,PASSED
+Validation population unchanged,PASSED
+75 operating policies,PASSED
+15 reproduction checks,PASSED
+Full-feature results reproduced,PASSED
+Complete ranking,PASSED
+Consecutive primary ranks,PASSED
+Correct ROC-AUC ranking,PASSED
+Five family leaders,PASSED
+Unique family leaders,PASSED
+Correct family ranks,PASSED
+Optimized F1 not below default,PASSED
+AllFeatures: five experiments,PASSED
+AllFeatures: correct feature count,PASSED
+RFMOnly: five experiments,PASSED
+RFMOnly: correct feature count,PASSED
+BehavioralOnly: five experiments,PASSED
+BehavioralOnly: correct feature count,PASSED
+GradientBoosting: three configurations,PASSED
+GradientBoosting: parameters unchanged,PASSED
+GradientBoosting: weighting unchanged,PASSED
+GradientBoosting: correct family leader,PASSED
+LightGBM: three configurations,PASSED
+LightGBM: parameters unchanged,PASSED
+LightGBM: weighting unchanged,PASSED
+LightGBM: correct family leader,PASSED
+LogisticRegression: three configurations,PASSED
+LogisticRegression: parameters unchanged,PASSED
+LogisticRegression: weighting unchanged,PASSED
+LogisticRegression: correct family leader,PASSED
+RandomForest: three configurations,PASSED
+RandomForest: parameters unchanged,PASSED
+RandomForest: weighting unchanged,PASSED
+RandomForest: correct family leader,PASSED
+XGBoost: three configurations,PASSED
+XGBoost: parameters unchanged,PASSED
+XGBoost: weighting unchanged,PASSED
+XGBoost: correct family leader,PASSED
+Train_ROC_AUC: valid metric,PASSED
+Train_AveragePrecision: valid metric,PASSED
+Train_Accuracy: valid metric,PASSED
+Train_BalancedAccuracy: valid metric,PASSED
+Train_Precision: valid metric,PASSED
+Train_Recall: valid metric,PASSED
+Train_F1: valid metric,PASSED
+Train_BrierScore: valid metric,PASSED
+Validation_ROC_AUC: valid metric,PASSED
+Validation_AveragePrecision: valid metric,PASSED
+Validation_Accuracy: valid metric,PASSED
+Validation_BalancedAccuracy: valid metric,PASSED
+Validation_Precision: valid metric,PASSED
+Validation_Recall: valid metric,PASSED
+Validation_F1: valid metric,PASSED
+Validation_BrierScore: valid metric,PASSED
+Full-feature ROC-AUC changes equal zero,PASSED
+Full-feature reduction equals zero,PASSED
