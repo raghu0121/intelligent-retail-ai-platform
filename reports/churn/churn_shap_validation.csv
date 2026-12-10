@@ -1,0 +1,50 @@
+Check,Status
+Five model families,PASSED
+Unique model families,PASSED
+200 explained customers per model,PASSED
+50 background customers per model,PASSED
+1000 additivity records,PASSED
+Correct local explanation count,PASSED
+Correct global importance count,PASSED
+Unique global feature records,PASSED
+Unique local explanation records,PASSED
+Finite SHAP contributions,PASSED
+Nonnegative absolute SHAP,PASSED
+Valid predicted probabilities,PASSED
+All additivity checks passed,PASSED
+Additivity error within tolerance,PASSED
+Ten reproduction records,PASSED
+All reproduction checks passed,PASSED
+Correct explanation output,PASSED
+21 visualization records,PASSED
+All visualizations verified,PASSED
+GradientBoosting: correct feature count,PASSED
+GradientBoosting: consecutive ranks,PASSED
+GradientBoosting: importance order,PASSED
+GradientBoosting: importance shares,PASSED
+GradientBoosting: complete local explanations,PASSED
+GradientBoosting: identical sample positions,PASSED
+LightGBM: correct feature count,PASSED
+LightGBM: consecutive ranks,PASSED
+LightGBM: importance order,PASSED
+LightGBM: importance shares,PASSED
+LightGBM: complete local explanations,PASSED
+LightGBM: identical sample positions,PASSED
+LogisticRegression: correct feature count,PASSED
+LogisticRegression: consecutive ranks,PASSED
+LogisticRegression: importance order,PASSED
+LogisticRegression: importance shares,PASSED
+LogisticRegression: complete local explanations,PASSED
+LogisticRegression: identical sample positions,PASSED
+RandomForest: correct feature count,PASSED
+RandomForest: consecutive ranks,PASSED
+RandomForest: importance order,PASSED
+RandomForest: importance shares,PASSED
+RandomForest: complete local explanations,PASSED
+RandomForest: identical sample positions,PASSED
+XGBoost: correct feature count,PASSED
+XGBoost: consecutive ranks,PASSED
+XGBoost: importance order,PASSED
+XGBoost: importance shares,PASSED
+XGBoost: complete local explanations,PASSED
+XGBoost: identical sample positions,PASSED

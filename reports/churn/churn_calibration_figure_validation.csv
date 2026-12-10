@@ -1,0 +1,10 @@
+Figure,Width,Height,SizeBytes,Status
+churn_calibration_gradientboosting.png,1601,1060,135914,PASSED
+churn_calibration_lightgbm.png,1601,1060,136237,PASSED
+churn_calibration_logisticregression.png,1601,1060,139869,PASSED
+churn_calibration_randomforest.png,1601,1060,132274,PASSED
+churn_calibration_xgboost.png,1601,1060,133779,PASSED
+churn_calibration_validation_brierscore.png,2141,1058,62703,PASSED
+churn_calibration_validation_logloss.png,2142,1058,63474,PASSED
+churn_calibration_validation_expectedcalibrationerror.png,2142,1058,62818,PASSED
+churn_calibration_validation_roc_auc.png,2142,1058,65546,PASSED

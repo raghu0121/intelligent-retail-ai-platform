@@ -1,0 +1,43 @@
+Check,Status
+Seven source models,PASSED
+Seven ranked models,PASSED
+Expected classifier families,PASSED
+Unique model families,PASSED
+Validation results only,PASSED
+Primary ranks consecutive,PASSED
+ROC-AUC sorted descending,PASSED
+Correct primary leader,PASSED
+Dummy ROC-AUC equals 0.5,PASSED
+Dummy ROC-AUC gain zero,PASSED
+Dummy AP gain zero,PASSED
+Dummy Brier reduction zero,PASSED
+Dummy Brier skill zero,PASSED
+Eight metric leaders,PASSED
+Unique leader metrics,PASSED
+Nonnegative leader gaps,PASSED
+At least one Pareto-optimal model,PASSED
+Original metrics preserved,PASSED
+ROC_AUC: valid range,PASSED
+ROC_AUC: correct leader,PASSED
+ROC_AUC: rank range,PASSED
+AveragePrecision: valid range,PASSED
+AveragePrecision: correct leader,PASSED
+AveragePrecision: rank range,PASSED
+Accuracy: valid range,PASSED
+Accuracy: correct leader,PASSED
+Accuracy: rank range,PASSED
+BalancedAccuracy: valid range,PASSED
+BalancedAccuracy: correct leader,PASSED
+BalancedAccuracy: rank range,PASSED
+Precision: valid range,PASSED
+Precision: correct leader,PASSED
+Precision: rank range,PASSED
+Recall: valid range,PASSED
+Recall: correct leader,PASSED
+Recall: rank range,PASSED
+F1: valid range,PASSED
+F1: correct leader,PASSED
+F1: rank range,PASSED
+BrierScore: valid range,PASSED
+BrierScore: correct leader,PASSED
+BrierScore: rank range,PASSED

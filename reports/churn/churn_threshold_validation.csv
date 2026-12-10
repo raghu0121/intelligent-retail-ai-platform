@@ -1,0 +1,75 @@
+Check,Status
+455 threshold evaluations,PASSED
+25 operating policies,PASSED
+Five classifier families,PASSED
+15 reproduction checks,PASSED
+Original metrics reproduced,PASSED
+Unique threshold evaluations,PASSED
+Correct confusion matrix totals,PASSED
+Correct positive population,PASSED
+Correct negative population,PASSED
+Correct predicted churn counts,PASSED
+Feasible threshold range,PASSED
+Recall policy constraint,PASSED
+Precision policy constraint,PASSED
+Precision policy predicts churners,PASSED
+GradientBoosting: 91 thresholds,PASSED
+GradientBoosting: correct threshold grid,PASSED
+GradientBoosting: recall monotonic,PASSED
+GradientBoosting: specificity monotonic,PASSED
+GradientBoosting: predicted count monotonic,PASSED
+GradientBoosting: ROC-AUC unchanged,PASSED
+GradientBoosting: AP unchanged,PASSED
+GradientBoosting: Brier unchanged,PASSED
+GradientBoosting: default threshold,PASSED
+GradientBoosting: maximum F1,PASSED
+GradientBoosting: maximum balanced accuracy,PASSED
+GradientBoosting: F1 not worse than default,PASSED
+LightGBM: 91 thresholds,PASSED
+LightGBM: correct threshold grid,PASSED
+LightGBM: recall monotonic,PASSED
+LightGBM: specificity monotonic,PASSED
+LightGBM: predicted count monotonic,PASSED
+LightGBM: ROC-AUC unchanged,PASSED
+LightGBM: AP unchanged,PASSED
+LightGBM: Brier unchanged,PASSED
+LightGBM: default threshold,PASSED
+LightGBM: maximum F1,PASSED
+LightGBM: maximum balanced accuracy,PASSED
+LightGBM: F1 not worse than default,PASSED
+LogisticRegression: 91 thresholds,PASSED
+LogisticRegression: correct threshold grid,PASSED
+LogisticRegression: recall monotonic,PASSED
+LogisticRegression: specificity monotonic,PASSED
+LogisticRegression: predicted count monotonic,PASSED
+LogisticRegression: ROC-AUC unchanged,PASSED
+LogisticRegression: AP unchanged,PASSED
+LogisticRegression: Brier unchanged,PASSED
+LogisticRegression: default threshold,PASSED
+LogisticRegression: maximum F1,PASSED
+LogisticRegression: maximum balanced accuracy,PASSED
+LogisticRegression: F1 not worse than default,PASSED
+RandomForest: 91 thresholds,PASSED
+RandomForest: correct threshold grid,PASSED
+RandomForest: recall monotonic,PASSED
+RandomForest: specificity monotonic,PASSED
+RandomForest: predicted count monotonic,PASSED
+RandomForest: ROC-AUC unchanged,PASSED
+RandomForest: AP unchanged,PASSED
+RandomForest: Brier unchanged,PASSED
+RandomForest: default threshold,PASSED
+RandomForest: maximum F1,PASSED
+RandomForest: maximum balanced accuracy,PASSED
+RandomForest: F1 not worse than default,PASSED
+XGBoost: 91 thresholds,PASSED
+XGBoost: correct threshold grid,PASSED
+XGBoost: recall monotonic,PASSED
+XGBoost: specificity monotonic,PASSED
+XGBoost: predicted count monotonic,PASSED
+XGBoost: ROC-AUC unchanged,PASSED
+XGBoost: AP unchanged,PASSED
+XGBoost: Brier unchanged,PASSED
+XGBoost: default threshold,PASSED
+XGBoost: maximum F1,PASSED
+XGBoost: maximum balanced accuracy,PASSED
+XGBoost: F1 not worse than default,PASSED

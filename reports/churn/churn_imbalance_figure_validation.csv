@@ -1,0 +1,7 @@
+Figure,Width,Height,SizeBytes,Status
+churn_imbalance_distribution.png,1600,880,38857,PASSED
+churn_imbalance_weights.png,1960,879,56671,PASSED
+churn_imbalance_validation_roc_auc.png,2142,1058,74615,PASSED
+churn_imbalance_validation_recall.png,2141,1058,74988,PASSED
+churn_imbalance_validation_brierscore.png,2141,1058,69932,PASSED
+churn_imbalance_optimizedf1.png,2141,1058,74855,PASSED

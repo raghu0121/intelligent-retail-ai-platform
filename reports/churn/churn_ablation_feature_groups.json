@@ -1,0 +1,48 @@
+{
+    "AllFeatures": [
+        "Recency",
+        "Frequency",
+        "Monetary",
+        "AverageOrderValue",
+        "CustomerTenure",
+        "TotalQuantity",
+        "UniqueProducts",
+        "PurchaseDays",
+        "AveragePurchaseInterval",
+        "PurchaseIntervalStd",
+        "MaxPurchaseInterval",
+        "HasRepeatPurchaseDays",
+        "AverageBasketSize",
+        "OrderValueStd",
+        "Recent30DayOrders",
+        "Recent60DayOrders",
+        "Recent30DayRevenue",
+        "Recent60DayRevenue",
+        "RevenueMomentum",
+        "OrderMomentum"
+    ],
+    "RFMOnly": [
+        "Recency",
+        "Frequency",
+        "Monetary",
+        "AverageOrderValue",
+        "CustomerTenure",
+        "TotalQuantity",
+        "UniqueProducts"
+    ],
+    "BehavioralOnly": [
+        "PurchaseDays",
+        "AveragePurchaseInterval",
+        "PurchaseIntervalStd",
+        "MaxPurchaseInterval",
+        "HasRepeatPurchaseDays",
+        "AverageBasketSize",
+        "OrderValueStd",
+        "Recent30DayOrders",
+        "Recent60DayOrders",
+        "Recent30DayRevenue",
+        "Recent60DayRevenue",
+        "RevenueMomentum",
+        "OrderMomentum"
+    ]
+}

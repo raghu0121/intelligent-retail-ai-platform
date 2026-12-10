@@ -1,0 +1,5 @@
+Dataset,Class,ClassName,Customers,Percentage
+Train,0,Returning,1753,61.92158247968915
+Train,1,Churned,1078,38.07841752031084
+Validation,0,Returning,1416,42.28127799343088
+Validation,1,Churned,1933,57.71872200656912

@@ -1,0 +1,24 @@
+Check,Status
+Test dataset not empty,PASSED
+Unique column names,PASSED
+Training schema reproduced,PASSED
+Validation schema reproduced,PASSED
+Exactly 20 features,PASSED
+Unique customers,PASSED
+Correct eligible customer population,PASSED
+Correct customer count,PASSED
+No missing customer IDs,PASSED
+No missing feature values,PASSED
+Finite feature values,PASSED
+Binary target,PASSED
+No missing target values,PASSED
+Independently reproduced churn labels,PASSED
+Complete observation horizon,PASSED
+Complete prediction horizon,PASSED
+Selected model features available,PASSED
+Correct locked test cutoff,PASSED
+Training precedes test,PASSED
+Validation precedes test,PASSED
+Correct observation window,PASSED
+Correct prediction horizon,PASSED
+Correct snapshot date: CutoffDate,PASSED

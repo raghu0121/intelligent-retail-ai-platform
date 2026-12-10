@@ -1,0 +1,9 @@
+Metric,BestModel,ModelFamily,BestValue,Direction,TiedModels
+ROC_AUC,LogisticRegression,LogisticRegression,0.7477162193364724,Higher,1
+AveragePrecision,LogisticRegression,LogisticRegression,0.7632120500329149,Higher,1
+Accuracy,LGBMClassifier,LightGBM,0.6142131979695431,Higher,1
+BalancedAccuracy,LGBMClassifier,LightGBM,0.6408717458591633,Higher,1
+Precision,LGBMClassifier,LightGBM,0.7741659538066724,Higher,1
+Recall,LGBMClassifier,LightGBM,0.46818416968442833,Higher,1
+F1,LGBMClassifier,LightGBM,0.5834945196647324,Higher,1
+BrierScore,RandomForestClassifier,RandomForest,0.23696104981921276,Lower,1

@@ -1,0 +1,11 @@
+Figure,Width,Height,SizeBytes,Status
+consolidated_churn_roc_auc.png,1775,881,57872,PASSED
+consolidated_churn_averageprecision.png,1775,880,62092,PASSED
+consolidated_churn_accuracy.png,1775,881,56484,PASSED
+consolidated_churn_balancedaccuracy.png,1775,880,59987,PASSED
+consolidated_churn_precision.png,1775,880,55456,PASSED
+consolidated_churn_recall.png,1775,880,55651,PASSED
+consolidated_churn_f1.png,1775,881,54917,PASSED
+consolidated_churn_brierscore.png,1775,880,58817,PASSED
+consolidated_churn_precision_recall.png,1781,1060,47533,PASSED
+consolidated_churn_pareto.png,1774,1060,71982,PASSED
