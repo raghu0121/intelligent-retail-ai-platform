@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "forecast_origin": "2011-12-08",
+  "strategy": "MovingAverage28",
+  "forecast_products": 3897,
+  "matched_inventory_policies": 3897,
+  "forecast_policy_products": 3897,
+  "validation_checks": 23,
+  "actual_inventory_available": false,
+  "automatic_purchase_orders": false,
+  "safety_stock_recalibrated": false,
+  "eoq_recalculated": false,
+  "inventory_policy_basis": "HistoricalScenarioWithForecastDemand",
+  "forecast_manifest_sha256": "6895fb931b8f05991a9a2fc22078156c2d4b458e6dcc2246edf2edb746dadf8c",
+  "intelligence_manifest_sha256": "c6841d11a79ae6c27fc7c51758831f0968b5d6ff8886c158621d771b668c49db",
+  "recommendations_sha256": "9bb06b30425d53c339872cd9938e35363d501487ae19cd2a60d47c6dfca5ceba"
+}

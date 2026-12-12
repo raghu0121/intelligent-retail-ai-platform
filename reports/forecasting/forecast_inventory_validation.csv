@@ -1,0 +1,24 @@
+Check,Status
+Nonempty integrated output,PASSED
+Product count preserved,PASSED
+Unique product keys,PASSED
+Product population preserved,PASSED
+Seven-day forecasts preserved,PASSED
+Thirty-day forecasts preserved,PASSED
+At least one eligible inventory policy,PASSED
+Eligible products have inventory policies,PASSED
+Lead-time coverage correct,PASSED
+Lead-time demand nonnegative,PASSED
+Lead-time demand within thirty-day forecast,PASSED
+Safety stock nonnegative,PASSED
+Forecast reorder points finite,PASSED
+Forecast reorder points nonnegative,PASSED
+Forecast reorder point formula correct,PASSED
+Reorder point changes correct,PASSED
+Missing policies not fabricated,PASSED
+Seven-day planning quantities correct,PASSED
+Thirty-day planning quantities correct,PASSED
+Actual inventory not fabricated,PASSED
+Purchase quantities not fabricated,PASSED
+Policy coverage report reconciled,PASSED
+Policy actions report reconciled,PASSED

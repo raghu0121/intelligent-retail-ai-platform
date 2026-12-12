@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "forecast_origin": "2011-12-08",
+  "forecast_start": "2011-12-09",
+  "forecast_end": "2012-01-07",
+  "strategy": "MovingAverage28",
+  "model": "MovingAverage28",
+  "horizons_days": [
+    7,
+    30
+  ],
+  "forecast_products": 3897,
+  "daily_forecast_rows": 116910,
+  "product_summary_rows": 7794,
+  "selection_metric": "CumulativeMAE30",
+  "secondary_metric": "CumulativeMAE7",
+  "selection_evidence": "RetrospectiveMultiHorizonEvaluation",
+  "independent_test_after_selection": false,
+  "model_retrained": false,
+  "future_actuals_used": false,
+  "prediction_intervals_generated": false,
+  "evaluation_sha256": "95f6c320fd95d69e48969d8f236ed7bf4f8d4a67c797c437c201712ae1f25eec",
+  "reference_model_sha256": "20fd65d9ca1a79cb3b6dcc45a64d591bc1c5f3a79a73a31dde9c34260c6b6e7e",
+  "daily_forecast_sha256": "a1a6cb376541805adf5134a43e95e3a30f4d992e8c795120ab85b8ef8a6d3bf3",
+  "product_summary_sha256": "4df466ea1683b2911c727359a6f4b6731db0decbd4de3261a453b3a2651f3f6c",
+  "coverage_sha256": "80a61ecb59137668ee8cc1e5e87b2d26596b959e1ad2d371bdec16967362f423"
+}

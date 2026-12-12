@@ -1,0 +1,23 @@
+Check,Status
+Six integration tables,PASSED
+Customer population preserved,PASSED
+Unique customer snapshot keys,PASSED
+No missing customer keys,PASSED
+Customer identifiers preserved,PASSED
+No missing fact values,PASSED
+Valid churn probabilities,PASSED
+Valid raw probabilities,PASSED
+Correct churn classifications,PASSED
+Historical revenue preserved,PASSED
+Flagged customer count preserved,PASSED
+Aggregate customer counts reconciled,PASSED
+Aggregate flagged counts reconciled,PASSED
+Aggregate revenue reconciled,PASSED
+Unique aggregate table keys,PASSED
+Aggregate identifiers excluded,PASSED
+Consistent snapshot dates,PASSED
+Consistent currency,PASSED
+No fabricated future outcomes,PASSED
+Historical snapshot identified,PASSED
+Decision support limitation retained,PASSED
+Calibration limitation retained,PASSED

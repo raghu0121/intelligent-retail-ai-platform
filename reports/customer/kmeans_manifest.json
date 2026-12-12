@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "cutoff_date": "2011-12-09",
+  "customers": 3478,
+  "configurations_evaluated": 9,
+  "selected_clusters": 2,
+  "silhouette_score": 0.42890220726798167,
+  "davies_bouldin_index": 0.9158573929384906,
+  "calinski_harabasz_score": 3208.4611089733553,
+  "adjusted_rand_index": 0.33495932275764884,
+  "selection_metric": "SilhouetteScore",
+  "minimum_cluster_share": 0.01,
+  "features": [
+    "Recency",
+    "Frequency",
+    "Monetary"
+  ],
+  "validation_checks": 22,
+  "evaluation_basis": "SameSnapshotInternal",
+  "independent_temporal_validation": false,
+  "churn_model_retrained": false
+}

@@ -1,0 +1,27 @@
+Check,Status
+Predictions not empty,PASSED
+Expected prediction row count,PASSED
+Expected forecast origins,PASSED
+Expected forecasting strategies,PASSED
+Expected forecast days,PASSED
+No duplicate prediction keys,PASSED
+All predictions finite,PASSED
+All predictions nonnegative,PASSED
+Actual demand finite,PASSED
+Actual demand nonnegative,PASSED
+Actual demand after forecast origin,PASSED
+Correct horizon dates,PASSED
+Evaluation starts in test period,PASSED
+Evaluation ends in test period,PASSED
+Identical product population,PASSED
+Complete product-origin-strategy coverage,PASSED
+Identical actuals across strategies,PASSED
+All strategies evaluated per key,PASSED
+Correct origin-level metric count,PASSED
+Correct pooled metric count,PASSED
+Correct horizon-day metric count,PASSED
+Correct baseline comparison count,PASSED
+Nonnegative cumulative MAE,PASSED
+Nonnegative daily MAE,PASSED
+Daily and cumulative RMSE finite,PASSED
+Correct error calculation,PASSED

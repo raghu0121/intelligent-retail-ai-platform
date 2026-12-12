@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "cutoff_date": "2011-12-09",
+  "observation_window_days": 180,
+  "minimum_purchases": 1,
+  "customers": 3478,
+  "observed_segments": 5,
+  "scoring_method": "QuartileRankFirst",
+  "tie_breaking": "AscendingCustomerID",
+  "original_segmentation_author": "Sneha",
+  "original_source": "notebooks/06_advanced_business_analytics.py",
+  "integration_author": "Raghu",
+  "validation_checks": 22,
+  "customer_level_data_public": false,
+  "churn_model_retrained": false
+}

@@ -1,0 +1,23 @@
+Check,Status
+Nonempty customer segmentation,PASSED
+Customer count preserved,PASSED
+Unique customer identifiers,PASSED
+Customer population preserved,PASSED
+Original feature values preserved,PASSED
+Correct snapshot date,PASSED
+No missing RFM values,PASSED
+Valid individual RFM scores,PASSED
+Valid combined RFM score,PASSED
+Combined score calculation correct,PASSED
+Valid customer segment names,PASSED
+Original segment rules preserved,PASSED
+Deterministic scoring after row shuffle,PASSED
+Customer profiles reconciled,PASSED
+Revenue profiles reconciled,PASSED
+Order counts reconciled,PASSED
+Customer percentages reconciled,PASSED
+Revenue percentages reconciled,PASSED
+Correct score distribution rows,PASSED
+Score distribution reconciled,PASSED
+All business recommendations available,PASSED
+Observation window preserved,PASSED
