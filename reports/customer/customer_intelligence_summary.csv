@@ -1,0 +1,2 @@
+CutoffDate,Customers,FlaggedCustomers,FlaggedCustomerPct,MeanChurnProbability,HistoricalRevenue,FlaggedHistoricalRevenue,CriticalRetentionCustomers,ObservedFutureOutcomesAvailable
+2011-12-09,3478,2561,73.63427257044279,0.5460226707494333,5113244.833000001,1756590.822,726,False

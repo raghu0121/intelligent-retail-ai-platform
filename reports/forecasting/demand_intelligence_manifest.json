@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "forecast_origin": "2011-12-08",
+  "strategy": "MovingAverage28",
+  "products": 3897,
+  "trend_threshold_pct": 20.0,
+  "low_demand_quantile": 0.2,
+  "high_demand_quantile": 0.8,
+  "low_demand_threshold": 8.571428571428571,
+  "high_demand_threshold": 308.57142857142856,
+  "validation_checks": 25,
+  "forecast_manifest_sha256": "6895fb931b8f05991a9a2fc22078156c2d4b458e6dcc2246edf2edb746dadf8c",
+  "intelligence_sha256": "c5c143f6ba6730980a7be73bf4f2cb11412eaed9956110bffae6292fc566d8a3",
+  "actual_inventory_available": false,
+  "automatic_purchase_orders": false
+}

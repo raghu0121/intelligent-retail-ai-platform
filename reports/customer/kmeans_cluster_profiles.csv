@@ -1,0 +1,3 @@
+ClusterID,CustomerCount,MeanRecency,MedianRecency,MeanFrequency,MedianFrequency,MeanMonetary,MedianMonetary,TotalRevenue,MeanRFMScore,CustomerSharePct,RevenueSharePct,RecencyProfile,FrequencyProfile,MonetaryProfile,ClusterProfile
+0,2247,66.86782376502002,57.0,1.4494882064975523,1.0,472.1247449933244,347.75,1060864.302,5.799732977303071,64.60609545715928,20.747379338328663,Less Recent,Lower Frequency,Lower Spending,Less Recent | Lower Frequency | Lower Spending
+1,1231,15.548334687246141,10.0,5.932575142160845,4.0,3291.9419423233144,1548.7,4052380.531,10.60357432981316,35.393904542840716,79.25262066167133,More Recent,Higher Frequency,Higher Spending,More Recent | Higher Frequency | Higher Spending

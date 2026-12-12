@@ -1,0 +1,4 @@
+InventoryPolicyAction,Products,ForecastDemand7,ForecastDemand30
+Decrease Reorder Point,2569,23721.5,101663.57142857143
+Increase Reorder Point,1102,100113.0,429055.71428571426
+Maintain Reorder Point,226,1802.2499999999998,7723.928571428571

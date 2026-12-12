@@ -1,0 +1,26 @@
+Check,Status
+Nonempty future forecasts,PASSED
+Correct daily forecast count,PASSED
+Correct product summary count,PASSED
+Correct portfolio forecast count,PASSED
+Correct forecast product population,PASSED
+Unique product-date keys,PASSED
+Unique product-horizon keys,PASSED
+Correct forecast origin,PASSED
+Correct first forecast date,PASSED
+Correct last forecast date,PASSED
+All forecast dates after origin,PASSED
+Correct horizon-day alignment,PASSED
+Complete product horizons,PASSED
+Correct forecasting strategy,PASSED
+Finite daily predictions,PASSED
+Nonnegative daily predictions,PASSED
+Actual future demand excluded,PASSED
+Identical horizon populations,PASSED
+Seven-day quantity reconciled,PASSED
+Thirty-day quantity reconciled,PASSED
+Thirty-day quantity not below seven-day,PASSED
+Portfolio quantity reconciled,PASSED
+Complete daily portfolio coverage,PASSED
+Coverage report reconciled,PASSED
+Unique coverage products,PASSED

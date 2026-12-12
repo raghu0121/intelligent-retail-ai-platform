@@ -1,0 +1,26 @@
+Check,Status
+Nonempty intelligence output,PASSED
+Unique product keys,PASSED
+Correct product population,PASSED
+Correct forecast origin,PASSED
+Seven-day quantities reconciled,PASSED
+Thirty-day quantities reconciled,PASSED
+Nonnegative forecasts,PASSED
+Nonnegative historical demand,PASSED
+Seven-day forecast within thirty-day,PASSED
+Seven-day history within thirty-day,PASSED
+Historical days valid,PASSED
+Nonzero days valid,PASSED
+Historical dates do not exceed origin,PASSED
+Correct percentage calculations,PASSED
+Undefined zero-base percentages preserved,PASSED
+Correct zero-demand classification,PASSED
+Correct trend classification,PASSED
+Valid demand ranks,PASSED
+Recommendations available,PASSED
+Stocking priorities available,PASSED
+Volume report reconciled,PASSED
+Trend report reconciled,PASSED
+Priority report reconciled,PASSED
+Forecast demand shares reconciled,PASSED
+Top product report sizes valid,PASSED

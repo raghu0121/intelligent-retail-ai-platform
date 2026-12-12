@@ -1,0 +1,23 @@
+Check,Status
+Customer count preserved,PASSED
+Unique customer identifiers,PASSED
+Original features preserved,PASSED
+Correct transformed feature dimensions,PASSED
+Finite transformed features,PASSED
+All configurations evaluated,PASSED
+Valid silhouette scores,PASSED
+Nonnegative inertia,PASSED
+Nonnegative Davies-Bouldin index,PASSED
+Finite evaluation metrics,PASSED
+Selected configuration eligible,PASSED
+Correct selected cluster count,PASSED
+Valid cluster identifiers,PASSED
+Cluster prediction reproducible,PASSED
+Cluster profiles reconciled,PASSED
+Cluster revenue reconciled,PASSED
+Customer percentages reconciled,PASSED
+Revenue percentages reconciled,PASSED
+Minimum cluster size respected,PASSED
+RFM comparison counts reconciled,PASSED
+RFM comparison percentages reconciled,PASSED
+Cluster interpretations available,PASSED

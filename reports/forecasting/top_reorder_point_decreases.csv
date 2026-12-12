@@ -1,0 +1,21 @@
+StockCode,InventorySegment,DemandVolumeClass,DemandTrend,ForecastLeadTimeDemand,SafetyStockUnits,ReorderPointUnits,ForecastReorderPointUnits,ReorderPointChangeUnits,EOQUnits,InventoryPolicyAction
+21212,AZ,High Demand,Stable,467.25,1157,2116,1625.0,-491.0,5557,Decrease Reorder Point
+17003,AZ,High Demand,Stable,315.0,3643,4369,3958.0,-411.0,7991,Decrease Reorder Point
+15036,AZ,High Demand,Stable,133.75,1134,1600,1268.0,-332.0,3322,Decrease Reorder Point
+22740,AZ,No Demand,No Demand,0.0,609,914,609.0,-305.0,2488,Decrease Reorder Point
+37410,BZ,No Demand,No Demand,0.0,3539,3835,3539.0,-296.0,6341,Decrease Reorder Point
+84270,AZ,No Demand,No Demand,0.0,642,907,642.0,-265.0,4671,Decrease Reorder Point
+21980,AZ,High Demand,Stable,81.49999999999999,2708,3045,2790.0,-255.0,4656,Decrease Reorder Point
+21984,AZ,Medium Demand,Stable,29.999999999999996,2939,3218,2969.0,-249.0,4217,Decrease Reorder Point
+84991,AZ,High Demand,Stable,293.25,798,1341,1092.0,-249.0,4332,Decrease Reorder Point
+21213,AZ,High Demand,Stable,150.5,729,1122,880.0,-242.0,3593,Decrease Reorder Point
+21982,AZ,High Demand,Stable,106.75,3014,3363,3121.0,-242.0,4352,Decrease Reorder Point
+21981,AZ,Medium Demand,Stable,55.75,2743,3030,2799.0,-231.0,4327,Decrease Reorder Point
+21977,AZ,High Demand,Stable,337.75,1034,1592,1372.0,-220.0,4393,Decrease Reorder Point
+84755,AZ,High Demand,Stable,218.0,727,1139,945.0,-194.0,3400,Decrease Reorder Point
+16033,BZ,No Demand,No Demand,0.0,772,949,772.0,-177.0,5483,Decrease Reorder Point
+21096,BZ,Medium Demand,Stable,7.0,1761,1945,1768.0,-177.0,4388,Decrease Reorder Point
+21088,BZ,Medium Demand,Stable,20.750000000000004,1799,1990,1820.0,-170.0,5608,Decrease Reorder Point
+71459,AZ,High Demand,Stable,170.99999999999997,602,940,773.0,-167.0,2690,Decrease Reorder Point
+40016,AZ,No Demand,No Demand,0.0,576,742,576.0,-166.0,2850,Decrease Reorder Point
+85099F,AZ,High Demand,Decreasing,181.75000000000003,606,954,788.0,-166.0,1816,Decrease Reorder Point

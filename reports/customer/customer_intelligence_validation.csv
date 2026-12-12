@@ -1,0 +1,25 @@
+Check,Status
+Nonempty customer intelligence,PASSED
+Customer population preserved,PASSED
+Original segmentation preserved,PASSED
+Unique customer snapshots,PASSED
+Correct cutoff date,PASSED
+Twenty model features available,PASSED
+Finite model features,PASSED
+Valid raw churn probabilities,PASSED
+Valid calibrated probabilities,PASSED
+Locked classification threshold preserved,PASSED
+Correct churn classification,PASSED
+Correct model family,PASSED
+Correct calibration method,PASSED
+Correct prediction horizon,PASSED
+Correct prediction dates,PASSED
+Future outcomes not fabricated,PASSED
+Valid customer value classes,PASSED
+Correct retention priority rules,PASSED
+Retention recommendations available,PASSED
+Unique retention ranks,PASSED
+Complete retention ranking,PASSED
+Customer counts reconciled,PASSED
+Flagged counts reconciled,PASSED
+Historical revenue reconciled,PASSED
