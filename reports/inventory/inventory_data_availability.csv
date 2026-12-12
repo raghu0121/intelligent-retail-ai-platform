@@ -1,0 +1,19 @@
+InventoryVariable,Availability,Source,IntendedUse
+ProductIdentifier,Observed,StockCode,Product-level inventory analysis
+TransactionDate,Observed,InvoiceDate,Historical sales timing
+SalesQuantity,Observed,Quantity,Recorded sales demand proxy
+SellingPrice,Observed,Price,Revenue and economic importance
+SalesRevenue,Derived,Quantity multiplied by Price,Revenue-based segmentation
+DemandForecast,ModelEstimated,Existing forecasting pipeline,Expected future recorded sales
+DemandVariability,Derived,Regularized historical sales,Inventory uncertainty analysis
+CurrentStock,Unavailable,Not present,Requires scenario input
+InventoryPosition,Unavailable,Not present,Requires scenario input
+SupplierLeadTime,Unavailable,Not present,Requires scenario assumption
+ProcurementUnitCost,Unavailable,Not present,Requires scenario assumption
+OrderingCost,Unavailable,Not present,Requires scenario assumption
+HoldingCost,Unavailable,Not present,Requires scenario assumption
+TargetServiceLevel,Unavailable,Not present,Requires policy assumption
+HistoricalStockouts,Unavailable,Not present,Cannot measure actual stockout rates
+UnfulfilledDemand,Unavailable,Not present,Cannot estimate actual lost sales directly
+SupplierReliability,Unavailable,Not present,Requires scenario assumption
+MinimumOrderQuantity,Unavailable,Not present,Requires scenario input

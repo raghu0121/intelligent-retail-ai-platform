@@ -1,0 +1,7 @@
+Figure,Width,Height,SizeBytes,Status
+safety_stock_lead_time_sensitivity.png,1523,983,120574,PASSED
+safety_stock_service_level_sensitivity.png,1523,983,96588,PASSED
+safety_stock_by_segment.png,1719,948,30730,PASSED
+safety_stock_distribution.png,1531,983,35170,PASSED
+top_safety_stock_products.png,1668,1260,68593,PASSED
+demand_variability_vs_safety_stock.png,1563,983,45498,PASSED

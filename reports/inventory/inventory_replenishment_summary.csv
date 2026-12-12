@@ -1,0 +1,8 @@
+InventoryScenario,ProductScenarios,Products,ReplenishmentTriggers,ImmediateStockoutFlags,RecommendedOrderUnits,EstimatedOrderExpenditure,ReplenishmentTriggerPct
+AtReorderPoint,4404,4404,4404,0,2128945,1920368.9626843124,100.0
+BackorderPressure,4404,4404,4404,4404,2299426,2126085.6506576817,100.0
+BelowSafetyStock,4404,4404,4404,370,2128945,1920368.9626843124,100.0
+HealthyInventory,4404,4404,0,0,0,0.0,0.0
+OutstandingOrder,4404,4404,0,0,0,0.0,0.0
+PotentialExcess,4404,4404,0,0,0,0.0,0.0
+Stockout,4404,4404,4404,4404,2169829,1951741.9808644736,100.0

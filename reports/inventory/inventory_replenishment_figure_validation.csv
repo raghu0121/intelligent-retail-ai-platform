@@ -1,0 +1,7 @@
+Figure,Width,Height,SizeBytes,Status
+replenishment_decisions_by_scenario.png,1826,1233,96952,PASSED
+replenishment_order_units.png,1802,1059,61839,PASSED
+replenishment_expenditure.png,1818,1059,73564,PASSED
+replenishment_priority_by_abc.png,1563,983,47780,PASSED
+replenishment_highest_expenditure.png,1685,1260,70458,PASSED
+replenishment_trigger_rates.png,1810,1059,69788,PASSED
