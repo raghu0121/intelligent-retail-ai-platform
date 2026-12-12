@@ -1,0 +1,7 @@
+Figure,Width,Height,SizeBytes,Status
+eoq_cost_curve.png,1671,983,116426,PASSED
+eoq_ordering_cost_sensitivity.png,1531,983,104764,PASSED
+eoq_holding_cost_sensitivity.png,1531,983,92313,PASSED
+eoq_product_distribution.png,1531,983,31116,PASSED
+eoq_inventory_cost_by_segment.png,1719,948,45779,PASSED
+eoq_highest_cost_products.png,1685,1260,67865,PASSED

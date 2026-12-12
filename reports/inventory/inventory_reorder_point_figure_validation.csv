@@ -1,0 +1,6 @@
+Figure,Width,Height,SizeBytes,Status
+reorder_point_lead_time_sensitivity.png,1523,983,128593,PASSED
+reorder_point_by_segment.png,1579,948,34512,PASSED
+reorder_point_components.png,1685,1260,67498,PASSED
+reorder_point_distribution.png,1531,983,35739,PASSED
+reorder_point_coverage_by_abc.png,1515,948,34885,PASSED

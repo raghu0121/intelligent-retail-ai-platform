@@ -1,0 +1,8 @@
+Figure,Width,Height,SizeBytes,Status
+abc_pareto_curve.png,1671,983,61798,PASSED
+abc_product_distribution.png,1408,809,24992,PASSED
+abc_revenue_distribution.png,1376,809,30308,PASSED
+xyz_product_distribution.png,1547,809,24857,PASSED
+xyz_demand_variability.png,1531,844,40878,PASSED
+abc_xyz_segmentation_matrix.png,1157,983,52245,PASSED
+inventory_segment_revenue.png,1794,1019,43559,PASSED

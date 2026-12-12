@@ -1,0 +1,10 @@
+Figure,Width,Height,SizeBytes,Status
+simulation_fill_rate.png,1671,1016,48991,PASSED
+simulation_lost_sales.png,1719,1016,56792,PASSED
+simulation_inventory_costs.png,1719,1016,63881,PASSED
+simulation_daily_inventory.png,1802,920,145475,PASSED
+simulation_cumulative_lost_sales.png,1858,920,127533,PASSED
+simulation_cost_service_tradeoff.png,1707,983,54071,PASSED
+simulation_product_21212.png,1826,920,130072,PASSED
+simulation_product_23166.png,1842,920,97226,PASSED
+simulation_product_84077.png,1842,920,135250,PASSED

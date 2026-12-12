@@ -1,0 +1,10 @@
+Metric,Value
+EligibleTransactions,1003260
+UniqueProducts,4893
+UniqueInvoices,39516
+Countries,43
+TotalUnitsSold,11187964
+TotalSalesRevenue,19642578.29
+FirstTransaction,2009-12-01 07:45:00
+LastTransaction,2011-12-09 12:50:00
+RecordedSalesDays,604
