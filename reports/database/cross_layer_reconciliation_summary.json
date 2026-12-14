@@ -1,0 +1,16 @@
+{
+  "database_checks": 123,
+  "api_checks": 78,
+  "api_checks_passed": 78,
+  "total_checks": 201,
+  "passed_checks": 201,
+  "failed_checks": 0,
+  "all_checks_passed": true,
+  "api_reconciliation_completed": true,
+  "historical_snapshot": true,
+  "api_reads_postgresql": false,
+  "sales_postgresql_reconciled": false,
+  "power_bi_connection_verified": false,
+  "actual_inventory_available": false,
+  "future_customer_outcomes_available": false
+}

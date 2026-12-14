@@ -1,0 +1,7 @@
+Table,SnapshotDate,PythonRows,PostgreSQLRows,PythonCustomers,PostgreSQLCustomers,PythonFlaggedCustomers,PostgreSQLFlaggedCustomers,PythonHistoricalRevenue,PostgreSQLHistoricalRevenue,ColumnsVerified,CellsVerified,ValidationPassed
+fact_customer_intelligence,2011-12-09,3478,3478,3478,3478,2561,2561,5113244.833,5113244.833,39,135642,True
+agg_customer_rfm,2011-12-09,5,5,3478,3478,2561,2561,5113244.833,5113244.833,15,75,True
+agg_customer_cluster,2011-12-09,2,2,3478,3478,2561,2561,5113244.833,5113244.833,15,30,True
+agg_customer_retention,2011-12-09,5,5,3478,3478,2561,2561,5113244.833000001,5113244.833000001,15,75,True
+agg_customer_value,2011-12-09,3,3,3478,3478,2561,2561,5113244.833000001,5113244.833000001,15,45,True
+agg_customer_portfolio,2011-12-09,1,1,3478,3478,2561,2561,5113244.833000001,5113244.833000001,11,11,True

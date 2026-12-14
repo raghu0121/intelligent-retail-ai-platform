@@ -1,0 +1,10 @@
+{
+  "total_checks": 123,
+  "passed_checks": 123,
+  "failed_checks": 0,
+  "all_checks_passed": true,
+  "historical_snapshot": true,
+  "actual_inventory_available": false,
+  "future_customer_outcomes_available": false,
+  "api_reconciliation_completed": false
+}

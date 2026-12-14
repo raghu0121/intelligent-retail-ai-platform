@@ -1,0 +1,5 @@
+Table,ForecastOrigin,PythonRows,PostgreSQLRows,PythonProducts,PostgreSQLProducts,QuantityColumn,PythonQuantity,PostgreSQLQuantity,QuantityDifference,ValidationPassed
+fact_demand_forecast_daily,2011-12-08,116910,116910,3897,3897,PredictedDemand,538443.2142857143,538443.2142856986,-1.57160684466362e-08,True
+fact_demand_forecast_horizon,2011-12-08,7794,7794,3897,3897,ForecastQuantity,664079.9642857143,664079.9642857168,2.444721758365631e-09,True
+fact_product_demand_intelligence,2011-12-08,3897,3897,3897,3897,ForecastDemand30,538443.2142857143,538443.2142857158,1.5133991837501526e-09,True
+fact_forecast_inventory_policy,2011-12-08,3897,3897,3897,3897,ForecastDemand30,538443.2142857143,538443.2142857158,1.5133991837501526e-09,True
