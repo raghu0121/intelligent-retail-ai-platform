@@ -287,3 +287,6 @@ Thumbs.db
 /models/forecasting/
 
 /models/
+reports/testing/coverage_html/
+reports/testing/coverage.xml
+reports/testing/test_results.xml
