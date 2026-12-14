@@ -1,0 +1,124 @@
+Category,Metric,Expected,Actual,Status
+Database,Required integration tables present,True,True,PASS
+Row Counts,fact_demand_forecast_daily,116910,116910,PASS
+Row Counts,fact_demand_forecast_horizon,7794,7794,PASS
+Row Counts,fact_product_demand_intelligence,3897,3897,PASS
+Row Counts,fact_forecast_inventory_policy,3897,3897,PASS
+Row Counts,fact_customer_intelligence,3478,3478,PASS
+Row Counts,agg_customer_rfm,5,5,PASS
+Row Counts,agg_customer_cluster,2,2,PASS
+Row Counts,agg_customer_retention,5,5,PASS
+Row Counts,agg_customer_value,3,3,PASS
+Row Counts,agg_customer_portfolio,1,1,PASS
+Row Counts,Total integration records,135992,135992,PASS
+Demand,Forecast products,3897,3897,PASS
+Demand,7-day daily forecast total,125636.75,125636.74999999964,PASS
+Demand,7-day horizon total,125636.75,125636.75,PASS
+Reporting,7-day forecast KPI,125636.75,125636.75,PASS
+Demand,30-day daily forecast total,538443.2142857143,538443.2142856986,PASS
+Demand,30-day horizon total,538443.2142857143,538443.2142857158,PASS
+Reporting,30-day forecast KPI,538443.2142857143,538443.2142857158,PASS
+Inventory,SafetyStockUnits,321882,321882,PASS
+Inventory,EOQUnits,1876875,1876875,PASS
+Inventory,ReorderPointUnits,428709,428709,PASS
+Inventory,ForecastReorderPointUnits,448404.0,448404.0,PASS
+Inventory Limitations,InventoryPositionAvailable,0,0,PASS
+Inventory Limitations,PurchaseQuantityAvailable,0,0,PASS
+Reporting,Inventory action distribution,"{'Decrease Reorder Point': 2569, 'Increase Reorder Point': 1102, 'Maintain Reorder Point': 226}","{'Decrease Reorder Point': 2569, 'Maintain Reorder Point': 226, 'Increase Reorder Point': 1102}",PASS
+Customer Portfolio,Customers,3478,3478,PASS
+Customer Portfolio,FlaggedCustomers,2561,2561,PASS
+Customer Portfolio,FlaggedCustomerPct,73.63427257044279,73.63427257044279,PASS
+Customer Portfolio,MeanChurnProbability,0.5460226707494333,0.5460226707494333,PASS
+Customer Portfolio,HistoricalRevenue,5113244.833000001,5113244.833000001,PASS
+Customer Portfolio,FlaggedHistoricalRevenue,1756590.822,1756590.822,PASS
+Customer Portfolio,CriticalRetentionCustomers,726,726,PASS
+Customer Reporting,vw_customer_segments row count,5,5,PASS
+Customer Reporting,vw_customer_segments group coverage,"{'Champions', 'Potential Loyalists', 'At Risk', 'Hibernating Customers', 'Loyal Customers'}","{'Champions', 'Potential Loyalists', 'At Risk', 'Hibernating Customers', 'Loyal Customers'}",PASS
+Customer Reporting,vw_customer_segments.Customers,3478,3478,PASS
+Customer Reporting,vw_customer_segments.FlaggedCustomers,2561,2561,PASS
+Customer Reporting,vw_customer_segments.HistoricalRevenue,5113244.833,5113244.833,PASS
+Customer Reporting,vw_customer_segments.FlaggedHistoricalRevenue,1756590.8220000002,1756590.8220000002,PASS
+Customer Reporting,vw_customer_clusters row count,2,2,PASS
+Customer Reporting,vw_customer_clusters group coverage,"{0, 1}","{0, 1}",PASS
+Customer Reporting,vw_customer_clusters.Customers,3478,3478,PASS
+Customer Reporting,vw_customer_clusters.FlaggedCustomers,2561,2561,PASS
+Customer Reporting,vw_customer_clusters.HistoricalRevenue,5113244.833,5113244.833,PASS
+Customer Reporting,vw_customer_clusters.FlaggedHistoricalRevenue,1756590.8220000002,1756590.8220000002,PASS
+Customer Reporting,vw_customer_retention row count,5,5,PASS
+Customer Reporting,vw_customer_retention group coverage,"{'Growth Opportunity', 'Loyalty Protection', 'High Retention', 'Selective Retention', 'Critical Retention'}","{'Growth Opportunity', 'Loyalty Protection', 'High Retention', 'Selective Retention', 'Critical Retention'}",PASS
+Customer Reporting,vw_customer_retention.Customers,3478,3478,PASS
+Customer Reporting,vw_customer_retention.FlaggedCustomers,2561,2561,PASS
+Customer Reporting,vw_customer_retention.HistoricalRevenue,5113244.833000001,5113244.833000001,PASS
+Customer Reporting,vw_customer_retention.FlaggedHistoricalRevenue,1756590.8220000002,1756590.8220000002,PASS
+Customer Reporting,vw_customer_value row count,3,3,PASS
+Customer Reporting,vw_customer_value group coverage,"{'Low', 'High', 'Medium'}","{'Low', 'High', 'Medium'}",PASS
+Customer Reporting,vw_customer_value.Customers,3478,3478,PASS
+Customer Reporting,vw_customer_value.FlaggedCustomers,2561,2561,PASS
+Customer Reporting,vw_customer_value.HistoricalRevenue,5113244.833000001,5113244.833000001,PASS
+Customer Reporting,vw_customer_value.FlaggedHistoricalRevenue,1756590.8220000002,1756590.8220000002,PASS
+Customer Limitations,Observed future outcomes,0,0,PASS
+Reporting,Required reporting views,True,True,PASS
+Privacy,vw_customer_clusters excludes CustomerID,False,False,PASS
+Privacy,vw_customer_portfolio excludes CustomerID,False,False,PASS
+Privacy,vw_customer_retention excludes CustomerID,False,False,PASS
+Privacy,vw_customer_segments excludes CustomerID,False,False,PASS
+Privacy,vw_customer_value excludes CustomerID,False,False,PASS
+Privacy,vw_daily_demand_forecast excludes CustomerID,False,False,PASS
+Privacy,vw_demand_horizon_kpis excludes CustomerID,False,False,PASS
+Privacy,vw_inventory_policy_summary excludes CustomerID,False,False,PASS
+Privacy,vw_inventory_recommendations excludes CustomerID,False,False,PASS
+Privacy,vw_product_demand excludes CustomerID,False,False,PASS
+Permissions,Internal schema access,False,False,PASS
+Permissions,Private customer SELECT,False,False,PASS
+Permissions,Reporting schema access,True,True,PASS
+Permissions,Reporting schema CREATE,False,False,PASS
+Permissions,vw_customer_clusters: SELECT,True,True,PASS
+Permissions,vw_customer_clusters: INSERT,False,False,PASS
+Permissions,vw_customer_clusters: UPDATE,False,False,PASS
+Permissions,vw_customer_clusters: DELETE,False,False,PASS
+Permissions,vw_customer_clusters: TRUNCATE,False,False,PASS
+Permissions,vw_customer_portfolio: SELECT,True,True,PASS
+Permissions,vw_customer_portfolio: INSERT,False,False,PASS
+Permissions,vw_customer_portfolio: UPDATE,False,False,PASS
+Permissions,vw_customer_portfolio: DELETE,False,False,PASS
+Permissions,vw_customer_portfolio: TRUNCATE,False,False,PASS
+Permissions,vw_customer_retention: SELECT,True,True,PASS
+Permissions,vw_customer_retention: INSERT,False,False,PASS
+Permissions,vw_customer_retention: UPDATE,False,False,PASS
+Permissions,vw_customer_retention: DELETE,False,False,PASS
+Permissions,vw_customer_retention: TRUNCATE,False,False,PASS
+Permissions,vw_customer_segments: SELECT,True,True,PASS
+Permissions,vw_customer_segments: INSERT,False,False,PASS
+Permissions,vw_customer_segments: UPDATE,False,False,PASS
+Permissions,vw_customer_segments: DELETE,False,False,PASS
+Permissions,vw_customer_segments: TRUNCATE,False,False,PASS
+Permissions,vw_customer_value: SELECT,True,True,PASS
+Permissions,vw_customer_value: INSERT,False,False,PASS
+Permissions,vw_customer_value: UPDATE,False,False,PASS
+Permissions,vw_customer_value: DELETE,False,False,PASS
+Permissions,vw_customer_value: TRUNCATE,False,False,PASS
+Permissions,vw_daily_demand_forecast: SELECT,True,True,PASS
+Permissions,vw_daily_demand_forecast: INSERT,False,False,PASS
+Permissions,vw_daily_demand_forecast: UPDATE,False,False,PASS
+Permissions,vw_daily_demand_forecast: DELETE,False,False,PASS
+Permissions,vw_daily_demand_forecast: TRUNCATE,False,False,PASS
+Permissions,vw_demand_horizon_kpis: SELECT,True,True,PASS
+Permissions,vw_demand_horizon_kpis: INSERT,False,False,PASS
+Permissions,vw_demand_horizon_kpis: UPDATE,False,False,PASS
+Permissions,vw_demand_horizon_kpis: DELETE,False,False,PASS
+Permissions,vw_demand_horizon_kpis: TRUNCATE,False,False,PASS
+Permissions,vw_inventory_policy_summary: SELECT,True,True,PASS
+Permissions,vw_inventory_policy_summary: INSERT,False,False,PASS
+Permissions,vw_inventory_policy_summary: UPDATE,False,False,PASS
+Permissions,vw_inventory_policy_summary: DELETE,False,False,PASS
+Permissions,vw_inventory_policy_summary: TRUNCATE,False,False,PASS
+Permissions,vw_inventory_recommendations: SELECT,True,True,PASS
+Permissions,vw_inventory_recommendations: INSERT,False,False,PASS
+Permissions,vw_inventory_recommendations: UPDATE,False,False,PASS
+Permissions,vw_inventory_recommendations: DELETE,False,False,PASS
+Permissions,vw_inventory_recommendations: TRUNCATE,False,False,PASS
+Permissions,vw_product_demand: SELECT,True,True,PASS
+Permissions,vw_product_demand: INSERT,False,False,PASS
+Permissions,vw_product_demand: UPDATE,False,False,PASS
+Permissions,vw_product_demand: DELETE,False,False,PASS
+Permissions,vw_product_demand: TRUNCATE,False,False,PASS
