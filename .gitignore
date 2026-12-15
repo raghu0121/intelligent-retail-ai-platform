@@ -290,3 +290,10 @@ Thumbs.db
 reports/testing/coverage_html/
 reports/testing/coverage.xml
 reports/testing/test_results.xml
+
+# Customer-level SHAP privacy protection
+/reports/churn/churn_shap_local_explanations.csv
+/reports/churn/churn_shap_additivity.csv
+/reports/churn/figures/churn_shap_*_high_risk.png
+/reports/churn/figures/churn_shap_*_low_risk.png
+/reports/churn/figures/churn_shap_*_beeswarm.png
