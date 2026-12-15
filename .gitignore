@@ -266,4 +266,38 @@ logs/
 
 # Operating system files
 .DS_Store
+
 Thumbs.db
+# =======
+
+
+# ============================================================
+# Customer Churn Intelligence - Generated Artifacts
+# ============================================================
+
+# Serialized machine learning models
+/models/churn/*.joblib
+
+# Generated automated testing reports
+/reports/churn/test_coverage/
+/reports/churn/pytest_results.xml
+
+# Local IDE workspace files
+*.code-workspace
+/models/churn/*.ubj
+
+/models/churn/lgbmclassifier.txt
+/models/forecasting/
+
+/models/
+reports/testing/coverage_html/
+reports/testing/coverage.xml
+reports/testing/test_results.xml
+
+# Customer-level SHAP privacy protection
+/reports/churn/churn_shap_local_explanations.csv
+/reports/churn/churn_shap_additivity.csv
+/reports/churn/figures/churn_shap_*_high_risk.png
+/reports/churn/figures/churn_shap_*_low_risk.png
+/reports/churn/figures/churn_shap_*_beeswarm.png
+
