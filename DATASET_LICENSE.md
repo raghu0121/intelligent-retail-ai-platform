@@ -9,6 +9,7 @@
 - **Collection period:** December 2009 - December 2011
 - **DOI:** https://doi.org/10.24432/C5CG6D
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
 - **License URL:** https://creativecommons.org/licenses/by/4.0/
 
 ## Citation
