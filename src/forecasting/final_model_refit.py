@@ -763,11 +763,57 @@ def save_model_artifact(artifact):
     return path
 
 
-def load_model_artifact(frequency):
-    """Load a trusted local forecasting artifact."""
+def load_model_artifact(frequency, expected_hash=None):
+    """Load a trusted local forecasting artifact.
+
+    Verify the model fingerprint before deserialization.
+    Fresh refits supply their newly calculated fingerprint;
+    existing models use the recorded refit summary.
+    """
 
     path = get_model_path(frequency)
 
+    if not path.is_file():
+        raise FileNotFoundError(
+            f"Forecasting model artifact unavailable: {path.name}"
+        )
+
+    if expected_hash is None:
+        summary = pd.read_csv(
+            REPORT_DIR / "final_model_refit_summary.csv",
+            dtype=str,
+        )
+
+        required_columns = {
+            "Frequency", "ArtifactSHA256", "Status",
+        }
+
+        if not required_columns.issubset(summary.columns):
+            raise ValueError("Invalid model refit summary.")
+
+        matches = summary.loc[summary["Frequency"].eq(frequency)]
+
+        if len(matches) != 1:
+            raise ValueError("Expected exactly one model fingerprint.")
+
+        record = matches.iloc[0]
+
+        if record["Status"] != "PASSED":
+            raise ValueError("Model refit validation unsuccessful.")
+
+        expected_hash = record["ArtifactSHA256"]
+
+    if (
+        not isinstance(expected_hash, str)
+        or len(expected_hash) != 64
+        or any(c not in "0123456789abcdef" for c in expected_hash)
+    ):
+        raise ValueError("Invalid model artifact fingerprint.")
+
+    if calculate_hash(path) != expected_hash:
+        raise ValueError("Model artifact fingerprint mismatch.")
+
+    # Only deserialize trusted locally generated artifacts.
     artifact = joblib.load(path)
 
     if artifact["schema_version"] != SCHEMA_VERSION:
@@ -939,8 +985,11 @@ def main():
             artifact
         )
 
+        model_hash = calculate_hash(path)
+
         restored = load_model_artifact(
-            frequency
+            frequency,
+            expected_hash=model_hash,
         )
 
         verify_roundtrip(
@@ -968,7 +1017,7 @@ def main():
             "ArtifactSizeMiB":
                 path.stat().st_size / (1024 ** 2),
             "ArtifactSHA256":
-                calculate_hash(path),
+                model_hash,
             "SelectionManifestSHA256":
                 artifact["selection_manifest_sha256"],
             "Status": "PASSED",
