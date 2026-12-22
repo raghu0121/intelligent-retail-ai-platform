@@ -100,6 +100,53 @@ See [Dataset Attribution and Licensing](DATASET_LICENSE.md).
 
 Forecast quantities represent historical-origin model estimates, not observed future sales. Customer retention screening results represent model-based risk assessments, not confirmed customer losses.
 
+## Machine Learning Evaluation
+
+### Customer Churn Prediction
+
+The final customer churn model uses a Random Forest classifier with sigmoid probability calibration, 20 engineered features, a 180-day observation window and a 90-day prediction horizon.
+
+The model was evaluated on a reserved temporal test population of 2,772 customers using a preselected classification threshold of 0.34.
+
+| Metric | Reserved Test Result |
+|---|---:|
+| ROC-AUC | 0.7360 |
+| Average Precision | 0.5988 |
+| Accuracy | 58.12% |
+| Balanced Accuracy | 64.41% |
+| Precision | 48.30% |
+| Recall | 93.76% |
+| F1 Score | 0.6375 |
+
+The model prioritizes customer retention screening through high recall, with a corresponding precision trade-off. Model-agnostic permutation SHAP supports feature-level explainability.
+
+See the [Final Customer Churn Model Card](docs/churn/FINAL_MODEL_CARD.md) for evaluation methodology, calibration, integrity checks and limitations.
+
+### Demand Forecasting
+
+The forecasting system evaluates 10 forecasting techniques across 59 candidate configurations, with 118 training and validation evaluations and 29 engineered forecasting features.
+
+Final models were selected using chronological validation data and evaluated on reserved temporal test observations.
+
+| Metric | Daily XGBoost | Weekly SES |
+|---|---:|---:|
+| Test observations | 506,610 | 64,296 |
+| Products | 3,897 | 3,572 |
+| Test MAE | 4.3987 | 17.7439 |
+| Naive baseline MAE | 5.2116 | 21.2065 |
+| MAE improvement | 15.60% | 16.33% |
+| Test RMSE | 24.9649 | 70.0128 |
+| Test WAPE | 119.15% | 67.54% |
+| Test MASE | 1.9461 | 1.0119 |
+| Forecast bias | +10.70% | -7.75% |
+
+Both selected forecasting models improve aggregate MAE relative to their naive benchmarks. However, both have MASE above one, and daily WAPE exceeds 100%.
+
+The forecasting system uses historical sales as a proxy for demand and provides historical-origin estimates rather than live production forecasts.
+
+See the [Final Demand Forecasting Report](docs/forecasting/FINAL_FORECASTING.md) for temporal evaluation, product-level diagnostics, prediction intervals and model limitations.
+
+Both machine learning systems are intended for research and decision-support demonstrations. Production effectiveness has not been established.
 ## Testing and Validation
 
 Latest verified automated test execution: December 15, 2026.
@@ -218,7 +265,91 @@ Some integration tests require configured PostgreSQL access and locally generate
 
 ## Security and Privacy
 
-The project includes selected security and privacy controls:
+The analytics and machine learning implementation includes:
 
-- Environment-based database credentials.
-- Exclusion of raw data and
+- Environment-based database credential configuration.
+- Exclusion of raw and processed datasets from version control.
+- Exclusion of generated model binaries.
+- Restricted distribution of customer-level SHAP artifacts.
+- SHA-256 fingerprint verification for forecasting model artifacts.
+- API input validation and structured error handling.
+- Selected automated security regression tests.
+
+Serialized model artifacts must only be loaded from trusted sources. Repository-wide security and privacy remediation remains pending before public release.
+
+## Technical Documentation
+
+| Module | Documentation |
+|---|---|
+| Sales Analytics | [Sales Analytics Guide](docs/sales_analytics/README.md) |
+| Customer Churn | [Final Churn Modelling](docs/churn/FINAL_CHURN_MODELLING.md) |
+| Model Evaluation | [Final Model Card](docs/churn/FINAL_MODEL_CARD.md) |
+| Demand Forecasting | [Final Forecasting Report](docs/forecasting/FINAL_FORECASTING.md) |
+| Demand Analytics | [Demand Analytics Guide](docs/demand/README.md) |
+| Inventory Intelligence | [Inventory Guide](docs/inventory/README.md) |
+| Inventory Simulation | [Simulation Results](docs/inventory/SIMULATION_RESULTS.md) |
+| Customer Intelligence | [Customer Integration Guide](docs/customer/INTEGRATION_GUIDE.md) |
+| Demand Decision Support | [Decision Support Guide](docs/forecasting/DEMAND_DECISION_SUPPORT.md) |
+| System Integration | [Integration Guide](docs/integration/SYSTEM_INTEGRATION.md) |
+| Testing | [Testing Summary](docs/testing/TESTING_SUMMARY.md) |
+
+## Contributors and Individual Responsibilities
+
+### Raghu — Analytics, Machine Learning and System Integration
+
+- Python data preprocessing and historical sales analytics.
+- Customer churn modelling, calibration and SHAP explainability.
+- Statistical and machine learning demand forecasting.
+- Inventory intelligence and replenishment policy simulation.
+- Customer segmentation and retention decision support.
+- FastAPI development and PostgreSQL analytics integration.
+- Automated testing, cross-layer reconciliation and selected security controls.
+- Model evaluation and technical documentation.
+
+Development branch: `feature/analytics-ml`
+
+### Sneha Ingale — Data Engineering, SQL and Business Intelligence
+
+- Dataset inspection, cleaning and data quality assessment.
+- Exploratory data analysis and business visualizations.
+- Customer segmentation and revenue concentration analysis.
+- PostgreSQL staging and SQL-based business analytics.
+- Retail star schema development and validation.
+- Power BI development and integration, pending final verification.
+
+Development branch: `feature/data-engineering`
+
+Individual contributions are maintained through Git commit history and module-specific documentation.
+
+## Project Limitations
+
+- The platform uses historical retail transactions from 2009 to 2011.
+- Recorded sales are used as a proxy for demand.
+- Actual inventory balances, lost sales and supplier lead times are unavailable.
+- Models require contemporary validation before operational deployment.
+- Inventory recommendations represent scenario-based decision support.
+- Automated test coverage remains incomplete.
+- Fresh-environment installation has not been independently verified.
+- Final collaborative integration and Power BI verification remain pending.
+- Docker deployment has been deferred.
+- Production effectiveness and live monitoring have not been established.
+
+## Project Status
+
+The platform is a research and portfolio-oriented retail analytics system.
+
+The analytics, machine learning and API implementation has completed its recorded offline evaluation and automated testing.
+
+Final collaborative integration, security remediation, business intelligence verification and public release preparation remain in progress.
+
+## Licensing
+
+The original Online Retail II dataset is distributed under the Creative Commons Attribution 4.0 International license.
+
+See [Dataset Attribution and Licensing](DATASET_LICENSE.md) for attribution and distribution considerations.
+
+Source-code licensing is separate from dataset licensing and remains pending agreement between the contributors.
+
+## Acknowledgements
+
+The project acknowledges Daqing Chen and the UCI Machine Learning Repository for providing the Online Retail II dataset, along with the open-source software communities supporting this implementation.
