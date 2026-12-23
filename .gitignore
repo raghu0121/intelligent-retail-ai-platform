@@ -297,3 +297,7 @@ reports/testing/test_results.xml
 /reports/churn/figures/churn_shap_*_high_risk.png
 /reports/churn/figures/churn_shap_*_low_risk.png
 /reports/churn/figures/churn_shap_*_beeswarm.png
+
+# Customer-level reports - excluded from public distribution
+/reports/customer_purchasing_behavior.csv
+/reports/top_customers_by_revenue.csv
