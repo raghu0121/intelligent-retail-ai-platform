@@ -672,3 +672,24 @@ SELECT
     (SELECT ROUND(SUM(revenue), 2)
      FROM retail.fact_sales)
         AS revenue_difference;
+
+-- Final Power BI KPI reconciliation
+SELECT
+    COUNT(*) AS total_sales_rows,
+    ROUND(SUM(revenue), 2) AS total_revenue,
+    SUM(quantity) AS total_units_sold,
+    COUNT(DISTINCT invoice_number) AS total_orders,
+    COUNT(DISTINCT customer_key)
+        FILTER (WHERE customer_key <> 0) AS total_customers
+FROM retail.fact_sales;
+
+SELECT
+    current_database(),
+    inet_server_addr(),
+    inet_server_port(),
+    version();
+
+SELECT
+    version(),
+    current_database(),
+    inet_server_port();
