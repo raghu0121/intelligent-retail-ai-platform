@@ -301,3 +301,6 @@ reports/testing/test_results.xml
 # Customer-level reports - excluded from public distribution
 /reports/customer_purchasing_behavior.csv
 /reports/top_customers_by_revenue.csv
+
+# Private Power BI dashboard files
+*.pbix
