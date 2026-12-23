@@ -1,6 +1,6 @@
 # Intelligent Retail AI Platform
 
-An end-to-end retail analytics and machine learning platform integrating historical sales analytics, demand forecasting, inventory optimization, customer churn prediction, customer intelligence and business reporting.
+A modular retail analytics and machine learning platform integrating historical sales analytics, demand forecasting, inventory optimization, customer churn prediction, customer intelligence and business reporting.
 
 ## Project Overview
 
@@ -16,28 +16,70 @@ The platform addresses five business challenges:
 
 ## System Architecture
 
+The platform contains two complementary analytical modules
+integrated within a common repository.
+
 ```mermaid
 flowchart TD
-    A[Online Retail II Dataset] --> B[ETL and Data Validation]
-    B --> C[Processed Retail Data]
-    C --> D[Sales Analytics]
-    C --> E[Demand Forecasting]
-    C --> F[Customer Churn Prediction]
-    E --> G[Inventory Intelligence]
-    F --> H[Customer Intelligence]
-    D --> I[FastAPI]
-    E --> I
-    F --> I
-    G --> I
-    H --> I
-    E --> J[PostgreSQL]
-    G --> J
-    H --> J
-    J --> K[Business Reporting Views]
-    K -. Planned Integration .-> L[Power BI]
-    I --> M[Cross-Layer Validation]
-    J --> M
+    A[UCI Online Retail II Dataset]
+
+    subgraph ML[Analytics and Machine Learning]
+        B[Two-Year Data Processing]
+        C[Sales Analytics]
+        D[Demand Forecasting]
+        E[Customer Churn Prediction]
+        F[Inventory Intelligence]
+        G[Customer Intelligence]
+        H[PostgreSQL intelligent_retail]
+        I[Business Reporting Views]
+        J[FastAPI]
+        K[Automated and Cross-Layer Validation]
+
+        B --> C
+        B --> D
+        B --> E
+        D --> F
+        E --> G
+        D --> H
+        F --> H
+        G --> H
+        H --> I
+        C --> J
+        I --> J
+        D --> J
+        E --> J
+        J --> K
+        H --> K
+    end
+
+    subgraph BI[Data Engineering and Business Intelligence]
+        L[First-Year Data Processing]
+        M[PostgreSQL intelligent_retail_db]
+        N[Staging and Data Quality Validation]
+        O[SQL Star Schema]
+        P[RFM Customer Segmentation]
+        Q[Power BI Dashboards]
+
+        L --> M
+        M --> N
+        N --> O
+        N --> P
+        O --> Q
+        P --> Q
+    end
+
+    A --> B
+    A --> L
 ```
+
+The modules retain independent PostgreSQL databases and
+different historical dataset coverage.
+
+Direct FastAPI-to-Power-BI integration, a shared database
+and automated cross-module synchronization have not been
+implemented.
+
+See the [Final System Architecture](docs/integration/FINAL_SYSTEM_ARCHITECTURE.md).
 
 ## Implemented Modules
 
@@ -51,6 +93,8 @@ flowchart TD
 | Customer Intelligence | RFM analysis, customer segmentation, retention screening and customer value analysis |
 | REST API | Versioned FastAPI endpoints with input validation and error handling |
 | Database Integration | PostgreSQL ingestion, reporting views and KPI reconciliation |
+| Dimensional Modelling | SQL star schema, fact and dimension tables |
+| Business Intelligence | Power BI |
 | Automated Testing | Regression, integration, API and selected security tests |
 
 ## Technology Stack
@@ -67,11 +111,12 @@ flowchart TD
 | REST API | FastAPI, Pydantic, Uvicorn |
 | Testing | Pytest, Pytest-Cov, HTTPX |
 | Development | VS Code, Jupyter, Git, GitHub |
-| Business Intelligence | Power BI — integration in progress |
+| Business Intelligence | Power BI |
 
 ## Dataset
 
-The project uses the Online Retail II dataset from the UCI Machine Learning Repository.
+The project uses the Online Retail II dataset from the
+UCI Machine Learning Repository.
 
 - Creator: Daqing Chen
 - Original transaction records: 1,067,371
@@ -79,9 +124,26 @@ The project uses the Online Retail II dataset from the UCI Machine Learning Repo
 - License: Creative Commons Attribution 4.0 International
 - DOI: https://doi.org/10.24432/C5CG6D
 
+### Analytical Dataset Coverage
+
+| Attribute | Analytics and ML | Data Engineering and BI |
+|---|---|---|
+| Coverage | Two years | First year |
+| Cleaned records | 1,007,913 | 504,730 |
+| Historical revenue | GBP 20,476,260.45 | GBP 10,271,762.65 |
+| Database | intelligent_retail | intelligent_retail_db |
+| Schema | retail_ml | retail |
+
+The modules use different historical coverage and
+independent database environments. Their aggregate
+results should not be compared without aligning date
+ranges and preprocessing definitions.
+
 See [Dataset Attribution and Licensing](DATASET_LICENSE.md).
 
 ## Verified Historical Results
+
+### Analytics and Machine Learning
 
 | Metric | Result |
 |---|---:|
@@ -99,6 +161,37 @@ See [Dataset Attribution and Licensing](DATASET_LICENSE.md).
 | Business reporting views | 10 |
 
 Forecast quantities represent historical-origin model estimates, not observed future sales. Customer retention screening results represent model-based risk assessments, not confirmed customer losses.
+
+### Reported Data Engineering and BI Results
+
+| Metric | Reported Result |
+|---|---:|
+| PostgreSQL staging records | 504,730 |
+| Fact sales records | 504,730 |
+| Staging and fact revenue | GBP 10,271,762.65 |
+| Revenue reconciliation difference | GBP 0.00 |
+| Date dimension records | 308 |
+| Customer dimension records | 4,313 |
+| Product dimension records | 4,252 |
+| Country dimension records | 41 |
+| Identified RFM customers | 4,312 |
+| Foreign-key validation | Passed |
+
+These results were reported by the data engineering
+contributor and are documented in the technical handover.
+
+### Power BI Dashboard
+
+The dashboard contains three reported analytical pages:
+
+- Executive Sales Overview
+- Customer Analytics
+- Product Performance
+
+Final refresh, DAX reconciliation, relationship validation
+and embedded-data privacy review remain pending confirmation.
+
+See the [Data Engineering Handover](docs/integration/DATA_ENGINEERING_HANDOVER.md).
 
 ## Machine Learning Evaluation
 
@@ -149,49 +242,70 @@ See the [Final Demand Forecasting Report](docs/forecasting/FINAL_FORECASTING.md)
 Both machine learning systems are intended for research and decision-support demonstrations. Production effectiveness has not been established.
 ## Testing and Validation
 
-Latest verified automated test execution: December 15, 2026.
+Latest verified automated test execution:
+December 23, 2026, following local branch integration.
 
 | Metric | Result |
 |---|---:|
 | Automated tests passed | 750 |
 | Test failures | 0 |
-| Execution time | 47.33 seconds |
-| Measured statement coverage | 33.22% |
-| PostgreSQL validation checks passed | 123 |
-| API reconciliation checks passed | 78 |
-| Total recorded cross-layer checks passed | 201 |
+| Execution time | 31.86 seconds |
+| Python source compilation | Passed |
+| Dependency consistency | Passed |
+| Working tree after testing | Clean |
+| Previously measured statement coverage | 33.22% |
+| Previously recorded PostgreSQL checks | 123 |
+| Previously recorded API reconciliation checks | 78 |
+| Total previously recorded cross-layer checks | 201 |
 
-The cross-layer reconciliation results are from previously recorded integration validation and are separate from the pytest test count.
+The coverage measurement and cross-layer reconciliation
+results are from earlier development validation.
+They were not remeasured during the final regression run.
 
-Significant coverage gaps remain in offline training, ETL and database execution paths.
+The modified ETL loader was syntax-validated but not
+runtime-tested during final integration. Power BI requires
+separate functional verification.
+
+Significant coverage gaps remain in offline training,
+ETL and database execution paths.
+
+See the [Final Integration Test Report](docs/testing/FINAL_INTEGRATION_TEST_REPORT.md).
 
 ## Repository Structure
 
 ```text
 intelligent-retail-ai-platform/
-├── src/
-│   ├── api/
-│   ├── churn/
-│   ├── customer/
-│   ├── database/
-│   ├── forecasting/
-│   └── inventory/
-├── sql/
-├── tests/
-├── reports/
-├── docs/
-├── .env.example
-├── .gitignore
-├── DATASET_LICENSE.md
-├── requirements.txt
-├── requirements-lock-windows.txt
-├── pytest.ini
-└── README.md
+|-- src/
+|   |-- api/
+|   |-- churn/
+|   |-- customer/
+|   |-- database/
+|   |-- forecasting/
+|   `-- inventory/
+|-- notebooks/
+|-- sql/
+|-- tests/
+|-- reports/
+|-- docs/
+|   |-- integration/
+|   `-- testing/
+|-- .env.example
+|-- .gitignore
+|-- DATASET_LICENSE.md
+|-- requirements.txt
+|-- requirements-lock-windows.txt
+|-- pytest.ini
+`-- README.md
 ```
 
-The structure above highlights selected project components rather than every repository directory.
+The structure highlights selected project components.
 
-Raw datasets, processed datasets and serialized model artifacts are maintained locally and excluded from the tracked project files.
+Raw datasets, processed datasets and generated model
+artifacts are maintained locally and excluded from the
+tracked project files.
+
+Power BI dashboard distribution is subject to final
+privacy and publication review.
 
 ## Local Installation
 
@@ -207,8 +321,9 @@ Raw datasets, processed datasets and serialized model artifacts are maintained l
 ```bash
 git clone https://github.com/raghu0121/intelligent-retail-ai-platform.git
 cd intelligent-retail-ai-platform
-git checkout feature/analytics-ml
 ```
+
+The integrated release is currently maintained locally on the `integration/final-release` branch. Public release preparation remains in progress.
 
 ### Create a Windows Virtual Environment
 
@@ -230,7 +345,17 @@ The Windows dependency snapshot preserves the tested package versions. Fresh-env
 
 Create a local `.env` file using `.env.example` as a reference.
 
-Configure the PostgreSQL host, port, database name, user, password and schema.
+Configure the appropriate PostgreSQL environment:
+
+- DB_ variables: analytics, machine learning and FastAPI.
+- RETAIL_DB_ variables: data engineering and PostgreSQL ETL.
+
+The two configurations refer to independent databases.
+
+The data engineering loader performs a full staging-table
+refresh using TRUNCATE TABLE. Run it only when an intentional
+refresh is required and the database has been configured
+and protected appropriately.
 
 Never commit the real `.env` file or database credentials.
 
@@ -265,17 +390,31 @@ Some integration tests require configured PostgreSQL access and locally generate
 
 ## Security and Privacy
 
-The analytics and machine learning implementation includes:
+Implemented security and privacy measures include:
 
 - Environment-based database credential configuration.
-- Exclusion of raw and processed datasets from version control.
+- Exclusion of local .env files from version control.
+- Exclusion of raw and processed datasets.
 - Exclusion of generated model binaries.
 - Restricted distribution of customer-level SHAP artifacts.
-- SHA-256 fingerprint verification for forecasting model artifacts.
+- SHA-256 fingerprint verification for forecasting artifacts.
 - API input validation and structured error handling.
 - Selected automated security regression tests.
+- Removal of hardcoded credentials from the integrated ETL loader.
+- Exclusion of two customer-level CSV reports from the
+  integrated repository snapshot.
+- Database password rotation reported by the data engineering
+  contributor.
 
-Serialized model artifacts must only be loaded from trusted sources. Repository-wide security and privacy remediation remains pending before public release.
+Serialized model artifacts must only be loaded from
+trusted sources.
+
+Historical credential exposure, historical customer-level
+files and embedded Power BI data require separate review
+and remediation before public distribution.
+
+The implemented controls do not constitute a comprehensive
+security audit.
 
 ## Technical Documentation
 
@@ -292,10 +431,14 @@ Serialized model artifacts must only be loaded from trusted sources. Repository-
 | Demand Decision Support | [Decision Support Guide](docs/forecasting/DEMAND_DECISION_SUPPORT.md) |
 | System Integration | [Integration Guide](docs/integration/SYSTEM_INTEGRATION.md) |
 | Testing | [Testing Summary](docs/testing/TESTING_SUMMARY.md) |
+| Final Architecture | [System Architecture](docs/integration/FINAL_SYSTEM_ARCHITECTURE.md) |
+| Data Engineering | [Technical Handover](docs/integration/DATA_ENGINEERING_HANDOVER.md) |
+| Star Schema | [Validation Report](reports/star_schema_validation_report.md) |
+| Final Regression Testing | [Integration Test Report](docs/testing/FINAL_INTEGRATION_TEST_REPORT.md) |
 
 ## Contributors and Individual Responsibilities
 
-### Raghu — Analytics, Machine Learning and System Integration
+### Ragini Pandit - Analytics, Machine Learning and System Integration
 
 - Python data preprocessing and historical sales analytics.
 - Customer churn modelling, calibration and SHAP explainability.
@@ -305,6 +448,7 @@ Serialized model artifacts must only be loaded from trusted sources. Repository-
 - FastAPI development and PostgreSQL analytics integration.
 - Automated testing, cross-layer reconciliation and selected security controls.
 - Model evaluation and technical documentation.
+- Final branch integration, credential configuration and post-merge regression testing.
 
 Development branch: `feature/analytics-ml`
 
@@ -315,7 +459,7 @@ Development branch: `feature/analytics-ml`
 - Customer segmentation and revenue concentration analysis.
 - PostgreSQL staging and SQL-based business analytics.
 - Retail star schema development and validation.
-- Power BI development and integration, pending final verification.
+- Power BI dashboard development, pending final functional verification.
 
 Development branch: `feature/data-engineering`
 
@@ -330,17 +474,39 @@ Individual contributions are maintained through Git commit history and module-sp
 - Inventory recommendations represent scenario-based decision support.
 - Automated test coverage remains incomplete.
 - Fresh-environment installation has not been independently verified.
-- Final collaborative integration and Power BI verification remain pending.
+- Independent PostgreSQL databases and different dataset coverage.
+- Direct FastAPI-to-Power-BI integration is not implemented.
+- Automated staging-to-star-schema refresh orchestration is not established.
+- Modified ETL loader runtime validation remains pending.
+- Final Power BI functional and privacy verification remains pending.
 - Docker deployment has been deferred.
 - Production effectiveness and live monitoring have not been established.
 
 ## Project Status
 
-The platform is a research and portfolio-oriented retail analytics system.
+The platform is a research and portfolio-oriented
+retail analytics system.
 
-The analytics, machine learning and API implementation has completed its recorded offline evaluation and automated testing.
+### Completed
 
-Final collaborative integration, security remediation, business intelligence verification and public release preparation remain in progress.
+- Analytics and machine learning implementation.
+- Historical model evaluation.
+- FastAPI and PostgreSQL analytics integration.
+- Data engineering and SQL star schema development.
+- Local collaborative branch integration.
+- Post-merge automated regression testing:
+  750 tests passed with zero failures.
+- Final architecture and technical handover documentation.
+
+### Remaining Release Requirements
+
+- Final Power BI functional verification and screenshots.
+- Runtime validation of the updated ETL loader.
+- Historical security and privacy remediation.
+- Contributor agreement on source-code licensing.
+- Public repository release.
+
+Production deployment has not been performed.
 
 ## Licensing
 
