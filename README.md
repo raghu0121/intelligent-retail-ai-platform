@@ -519,3 +519,18 @@ Source-code licensing is separate from dataset licensing and remains pending agr
 ## Acknowledgements
 
 The project acknowledges Daqing Chen and the UCI Machine Learning Repository for providing the Online Retail II dataset, along with the open-source software communities supporting this implementation.
+## Power BI Dashboard Availability and Data Privacy
+
+The business intelligence module includes three Power BI dashboard pages:
+
+- Executive Sales Dashboard
+- Customer Analytics Dashboard
+- Product Performance Dashboard
+
+The complete functional Power BI dashboard (.pbix) is retained in the private project archive because its Import-mode data model contains customer-level records.
+
+The public release excludes the original PBIX file and customer-level analytical exports. Dashboard screenshots, aggregate validation evidence and Power BI templates are eligible for public distribution only after privacy and credential verification.
+
+The PostgreSQL star-schema scripts and supporting technical documentation are included to support reproducibility.
+
+The project source-code license does not override the licensing terms applicable to the original dataset.
