@@ -21,6 +21,7 @@
 | Total customer revenue | 8,798,233.73 |
 | Average customer spending | 2,040.41 |
 
+
 ## 4. Revenue Reconciliation
 
 The filtered transaction-level revenue was compared with customer-level spending.
@@ -33,11 +34,7 @@ The filtered transaction-level revenue was compared with customer-level spending
 | Unique customers | 4,312 |
 | Transaction rows | 400,902 |
 
-## 5. Individual Customer Reconciliation
 
-A customer-level comparison was performed between transaction revenue and customer analytics spending.
-
-Result: Zero customers exceeded the revenue-difference tolerance of 0.01.
 
 ## 6. RFM Validation
 
