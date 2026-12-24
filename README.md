@@ -182,14 +182,21 @@ contributor and are documented in the technical handover.
 
 ### Power BI Dashboard
 
-The dashboard contains three reported analytical pages:
+The data engineering contributor completed three analytical dashboard pages and reported functional validation and KPI reconciliation. The public template has undergone static privacy and credential inspection; its runtime refresh has not been independently verified.
 
-- Executive Sales Overview
-- Customer Analytics
-- Product Performance
+[Power BI template (.pbit)](dashboards/Intelligent_Retail_AI_Public_Dashboard.pbit)
 
-Final refresh, DAX reconciliation, relationship validation
-and embedded-data privacy review remain pending confirmation.
+#### Executive Sales Overview
+
+![Executive Sales Overview](dashboards/screenshots/01_Executive_Sales_Public_Dashboard.png)
+
+#### Customer Analytics
+
+![Customer Analytics](dashboards/screenshots/02_Customer_Analytics_Public_Dashboard.png)
+
+#### Product Performance
+
+![Product Performance](dashboards/screenshots/03_Product_Performance_Public_Dashboard.png)
 
 See the [Data Engineering Handover](docs/integration/DATA_ENGINEERING_HANDOVER.md).
 
@@ -240,6 +247,7 @@ The forecasting system uses historical sales as a proxy for demand and provides 
 See the [Final Demand Forecasting Report](docs/forecasting/FINAL_FORECASTING.md) for temporal evaluation, product-level diagnostics, prediction intervals and model limitations.
 
 Both machine learning systems are intended for research and decision-support demonstrations. Production effectiveness has not been established.
+
 ## Testing and Validation
 
 Latest verified automated test execution:
@@ -286,11 +294,15 @@ intelligent-retail-ai-platform/
 |-- sql/
 |-- tests/
 |-- reports/
+|-- dashboards/
+|   |-- Intelligent_Retail_AI_Public_Dashboard.pbit
+|   `-- screenshots/
 |-- docs/
 |   |-- integration/
 |   `-- testing/
 |-- .env.example
 |-- .gitignore
+|-- LICENSE
 |-- DATASET_LICENSE.md
 |-- requirements.txt
 |-- requirements-lock-windows.txt
@@ -304,8 +316,7 @@ Raw datasets, processed datasets and generated model
 artifacts are maintained locally and excluded from the
 tracked project files.
 
-Power BI dashboard distribution is subject to final
-privacy and publication review.
+The repository includes a Power BI template and three aggregate dashboard screenshots. The original PBIX is excluded.
 
 ## Local Installation
 
@@ -323,7 +334,7 @@ git clone https://github.com/raghu0121/intelligent-retail-ai-platform.git
 cd intelligent-retail-ai-platform
 ```
 
-The integrated release is currently maintained locally on the `integration/final-release` branch. Public release preparation remains in progress.
+The integrated release is prepared on `integration/final-release` before publication to the default branch.
 
 ### Create a Windows Virtual Environment
 
@@ -409,9 +420,7 @@ Implemented security and privacy measures include:
 Serialized model artifacts must only be loaded from
 trusted sources.
 
-Historical credential exposure, historical customer-level
-files and embedded Power BI data require separate review
-and remediation before public distribution.
+Local Git history has been rewritten to remove known exposed credentials, excluded customer-level exports, the original PBIX and identified sensitive SQL and report content. Targeted checks and repository integrity verification have passed. Original history is retained in private recovery backups. Remote history replacement and final publication verification remain release gates; local remediation alone does not eliminate historical remote exposure or existing copies.
 
 The implemented controls do not constitute a comprehensive
 security audit.
@@ -433,6 +442,8 @@ security audit.
 | Testing | [Testing Summary](docs/testing/TESTING_SUMMARY.md) |
 | Final Architecture | [System Architecture](docs/integration/FINAL_SYSTEM_ARCHITECTURE.md) |
 | Data Engineering | [Technical Handover](docs/integration/DATA_ENGINEERING_HANDOVER.md) |
+| Staging Data Quality | [Validation Summary](reports/staging_data_quality_summary.md) |
+| SQL Validation | [Validation Report](reports/sql_validation_report.md) |
 | Star Schema | [Validation Report](reports/star_schema_validation_report.md) |
 | Final Regression Testing | [Integration Test Report](docs/testing/FINAL_INTEGRATION_TEST_REPORT.md) |
 
@@ -452,18 +463,18 @@ security audit.
 
 Development branch: `feature/analytics-ml`
 
-### Sneha Ingale — Data Engineering, SQL and Business Intelligence
+### Sneha Ingale - Data Engineering, SQL and Business Intelligence
 
 - Dataset inspection, cleaning and data quality assessment.
 - Exploratory data analysis and business visualizations.
 - Customer segmentation and revenue concentration analysis.
 - PostgreSQL staging and SQL-based business analytics.
 - Retail star schema development and validation.
-- Power BI dashboard development, pending final functional verification.
+- Power BI dashboard development, reported KPI reconciliation and privacy-reviewed template and screenshot handover.
 
 Development branch: `feature/data-engineering`
 
-Individual contributions are maintained through Git commit history and module-specific documentation.
+Individual contributions are documented in module-specific documentation and Git history. Privacy-related history rewriting removed some original file-level commits; the original contribution history is retained in private backups.
 
 ## Project Limitations
 
@@ -478,7 +489,9 @@ Individual contributions are maintained through Git commit history and module-sp
 - Direct FastAPI-to-Power-BI integration is not implemented.
 - Automated staging-to-star-schema refresh orchestration is not established.
 - Modified ETL loader runtime validation remains pending.
-- Final Power BI functional and privacy verification remains pending.
+- Public Power BI template runtime refresh has not been independently verified.
+- Sanitized SQL investigation queries have not been runtime-tested.
+- Preliminary country-level revenue figures in the staging report require reconciliation.
 - Docker deployment has been deferred.
 - Production effectiveness and live monitoring have not been established.
 
@@ -497,14 +510,15 @@ retail analytics system.
 - Post-merge automated regression testing:
   750 tests passed with zero failures.
 - Final architecture and technical handover documentation.
+- Power BI dashboard handover, static template inspection and aggregate screenshots.
+- MIT source-code licensing and local targeted privacy remediation.
 
 ### Remaining Release Requirements
 
-- Final Power BI functional verification and screenshots.
-- Runtime validation of the updated ETL loader.
-- Historical security and privacy remediation.
-- Contributor agreement on source-code licensing.
-- Public repository release.
+- Final repository-wide targeted security verification.
+- Controlled remote history replacement and publication verification.
+
+Outstanding runtime validation of the updated ETL loader, sanitized SQL and public Power BI template is documented under Project Limitations.
 
 Production deployment has not been performed.
 
@@ -514,11 +528,12 @@ The original Online Retail II dataset is distributed under the Creative Commons 
 
 See [Dataset Attribution and Licensing](DATASET_LICENSE.md) for attribution and distribution considerations.
 
-Source-code licensing is separate from dataset licensing and remains pending agreement between the contributors.
+Project source code is licensed under the [MIT License](LICENSE). Dataset licensing remains separate.
 
 ## Acknowledgements
 
 The project acknowledges Daqing Chen and the UCI Machine Learning Repository for providing the Online Retail II dataset, along with the open-source software communities supporting this implementation.
+
 ## Power BI Dashboard Availability and Data Privacy
 
 The business intelligence module includes three Power BI dashboard pages:
@@ -529,7 +544,7 @@ The business intelligence module includes three Power BI dashboard pages:
 
 The complete functional Power BI dashboard (.pbix) is retained in the private project archive because its Import-mode data model contains customer-level records.
 
-The public release excludes the original PBIX file and customer-level analytical exports. Dashboard screenshots, aggregate validation evidence and Power BI templates are eligible for public distribution only after privacy and credential verification.
+The release candidate excludes the original PBIX and the identified customer-level analytical exports. It includes the [Power BI template](dashboards/Intelligent_Retail_AI_Public_Dashboard.pbit), aggregate dashboard screenshots and validation reports. Static inspection found no embedded imported data payload or hardcoded credentials in the template. Its schema retains customer-level fields; refreshing it against a populated database may import customer-level records. The template is not an anonymization or access-control mechanism. Use authorized local data and credentials only.
 
 The PostgreSQL star-schema scripts and supporting technical documentation are included to support reproducibility.
 
