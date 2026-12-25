@@ -525,7 +525,7 @@ retail analytics system.
 - GitHub Support confirmed server-side garbage collection and
   Git cache invalidation for the reported historical commit.
 - All three checked historical commit URLs returned HTTP 404.
-- Final public release and publication verification pending.
+- Repository published publicly on 25 December 2026.
 
 Outstanding runtime validation of the updated ETL loader, sanitized SQL and public Power BI template is documented under Project Limitations.
 
