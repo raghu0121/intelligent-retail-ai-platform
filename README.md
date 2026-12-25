@@ -513,10 +513,19 @@ retail analytics system.
 - Power BI dashboard handover, static template inspection and aggregate screenshots.
 - MIT source-code licensing and local targeted privacy remediation.
 
-### Remaining Release Requirements
+### Release Readiness and Security Verification
 
-- Final repository-wide targeted security verification.
-- Controlled remote history replacement and publication verification.
+- Targeted repository security and privacy verification completed.
+- Historical credentials removed from the rewritten repository
+  history and affected credentials rotated.
+- Customer-level report exports and private Power BI artifacts
+  excluded from the public release.
+- Sanitized Git history synchronized across all three remote branches.
+- Both contributors synchronized with the sanitized repository.
+- GitHub Support confirmed server-side garbage collection and
+  Git cache invalidation for the reported historical commit.
+- All three checked historical commit URLs returned HTTP 404.
+- Final public release and publication verification pending.
 
 Outstanding runtime validation of the updated ETL loader, sanitized SQL and public Power BI template is documented under Project Limitations.
 
